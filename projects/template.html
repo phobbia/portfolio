@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project — Michele Arleo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/project.css">
+</head>
+<body>
+
+<nav id="nav" style="opacity:1;">
+  <a href="../" class="n-logo">Michele Arleo</a>
+  <ul class="n-links">
+    <li><a href="../#proj">Work</a></li>
+    <li><a href="../about.html">About</a></li>
+    <li><a href="../contact.html">Contact</a></li>
+  </ul>
+  <div class="n-dot">Available</div>
+</nav>
+
+<!-- Hero -->
+<section class="pj-hero" id="pjHero">
+  <div class="pj-hero-img" id="pjHeroImg"></div>
+  <div class="pj-hero-overlay">
+    <div class="pj-hero-info">
+      <div class="lbl" id="pjCat"></div>
+      <h1 class="pj-title" id="pjTitle"></h1>
+    </div>
+  </div>
+</section>
+
+<!-- Info bar -->
+<section class="pj-info-bar" id="pjInfoBar">
+  <div class="pj-info-item"><div class="pj-info-label">Year</div><div class="pj-info-value" id="pjYear"></div></div>
+  <div class="pj-info-item"><div class="pj-info-label">Client</div><div class="pj-info-value" id="pjClient"></div></div>
+  <div class="pj-info-item"><div class="pj-info-label">Role</div><div class="pj-info-value" id="pjRole"></div></div>
+  <div class="pj-info-item"><div class="pj-info-label">Tools</div><div class="pj-info-value" id="pjTools"></div></div>
+</section>
+
+<!-- Description -->
+<section class="pj-description" id="pjDesc">
+  <p id="pjLongDesc"></p>
+</section>
+
+<!-- Gallery -->
+<section class="pj-gallery" id="pjGallery">
+</section>
+
+<!-- Results -->
+<section class="pj-results" id="pjResults">
+  <div class="sec-title">RESULTS.</div>
+  <div class="pj-results-grid" id="pjResultsGrid"></div>
+</section>
+
+<!-- Link -->
+<div class="pj-link-wrap" id="pjLinkWrap" style="display:none;">
+  <a href="#" class="cta-btn" id="pjLink" target="_blank">View live project &rarr;</a>
+</div>
+
+<!-- Navigation -->
+<div class="pj-nav">
+  <a href="#" class="pj-nav-prev" id="pjPrev">&larr; Previous</a>
+  <a href="../" class="pj-nav-all">All projects</a>
+  <a href="#" class="pj-nav-next" id="pjNext">Next &rarr;</a>
+</div>
+
+<footer>
+  <div class="footer-left">
+    <p>&copy; 2025 Michele Arleo</p>
+    <p class="footer-role">Art Director &middot; UI Designer &middot; Festival Founder</p>
+  </div>
+  <div class="footer-links">
+    <a href="https://linkedin.com/in/michelearleo" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://behance.net/fiiico" target="_blank" rel="noopener">Behance</a>
+    <a href="https://instagram.com/fiii.co" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var slug = window.location.pathname.split('/').pop().replace('.html','');
+  fetch('../data/projects.json')
+    .then(function(r){ return r.json(); })
+    .then(function(projects){
+      var proj = projects.find(function(p){ return p.id === slug; });
+      if(!proj){ window.location.href = '../'; return; }
+
+      document.title = proj.name + ' — Michele Arleo';
+      document.getElementById('pjCat').textContent = proj.category;
+      document.getElementById('pjTitle').textContent = proj.name;
+      document.getElementById('pjHeroImg').style.backgroundImage = 'url(../' + proj.hero + ')';
+      document.getElementById('pjYear').textContent = proj.year;
+      document.getElementById('pjClient').textContent = proj.client;
+      document.getElementById('pjRole').textContent = proj.role;
+      document.getElementById('pjTools').textContent = proj.tools.join(', ');
+      document.getElementById('pjLongDesc').textContent = proj.longDescription;
+
+      var gallery = document.getElementById('pjGallery');
+      proj.gallery.forEach(function(img){
+        var div = document.createElement('div');
+        div.className = 'pj-gallery-img';
+        div.style.backgroundImage = 'url(../' + img + ')';
+        gallery.appendChild(div);
+      });
+
+      var grid = document.getElementById('pjResultsGrid');
+      proj.results.forEach(function(r){
+        var div = document.createElement('div');
+        div.className = 'pj-result-item';
+        div.innerHTML = '<div class="pj-result-value">' + r.value + '</div><div class="pj-result-label">' + r.label + '</div>';
+        grid.appendChild(div);
+      });
+
+      if(proj.link){
+        document.getElementById('pjLinkWrap').style.display = 'flex';
+        document.getElementById('pjLink').href = proj.link;
+      }
+
+      var idx = projects.findIndex(function(p){ return p.id === slug; });
+      var prevIdx = (idx - 1 + projects.length) % projects.length;
+      var nextIdx = (idx + 1) % projects.length;
+      document.getElementById('pjPrev').href = projects[prevIdx].id + '.html';
+      document.getElementById('pjNext').href = projects[nextIdx].id + '.html';
+    });
+})();
+</script>
+</body>
+</html>

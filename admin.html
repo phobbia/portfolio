@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin — Portfolio Manager</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'DM Sans',system-ui,sans-serif;background:#f5f0eb;color:#0a0907;padding:32px;}
+h1{font-size:28px;font-weight:700;margin-bottom:8px;}
+.subtitle{color:#888;margin-bottom:32px;font-size:14px;}
+.projects-list{display:flex;flex-direction:column;gap:12px;margin-bottom:32px;}
+.project-row{display:flex;align-items:center;gap:16px;background:#fff;border:2px solid #0a0907;border-radius:12px;padding:16px 20px;cursor:grab;}
+.project-row:hover{box-shadow:4px 4px 0 #0a0907;}
+.project-row .order{font-weight:700;font-size:18px;width:32px;text-align:center;color:#888;}
+.project-row .cover{width:64px;height:48px;border-radius:8px;background:#ddd;background-size:cover;background-position:center;border:1px solid #ccc;flex-shrink:0;}
+.project-row .info{flex:1;}
+.project-row .info .name{font-weight:700;font-size:16px;}
+.project-row .info .cat{font-size:12px;color:#888;text-transform:uppercase;letter-spacing:.08em;}
+.project-row .actions{display:flex;gap:8px;}
+.btn{font-size:13px;font-weight:600;padding:8px 16px;border-radius:100px;border:2px solid #0a0907;background:#fff;cursor:pointer;transition:all .15s;}
+.btn:hover{background:#0a0907;color:#fff;}
+.btn.danger{border-color:#c0392b;color:#c0392b;}
+.btn.danger:hover{background:#c0392b;color:#fff;}
+.btn.primary{background:#5C45FF;color:#fff;border-color:#5C45FF;}
+.btn.primary:hover{background:#4030cc;}
+
+/* Form */
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:1000;align-items:center;justify-content:center;}
+.modal.open{display:flex;}
+.modal-box{background:#fff;border-radius:16px;border:3px solid #0a0907;padding:32px;width:100%;max-width:600px;max-height:90vh;overflow-y:auto;}
+.modal-box h2{font-size:22px;margin-bottom:24px;}
+.field{margin-bottom:16px;}
+.field label{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#888;margin-bottom:6px;}
+.field input,.field textarea,.field select{width:100%;padding:10px 14px;border:2px solid #ddd;border-radius:8px;font-size:15px;font-family:inherit;}
+.field input:focus,.field textarea:focus{border-color:#5C45FF;outline:none;}
+.field textarea{min-height:80px;resize:vertical;}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.gallery-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;}
+.gallery-list .thumb{width:64px;height:48px;border-radius:6px;background:#ddd;background-size:cover;background-position:center;position:relative;}
+.gallery-list .thumb .remove{position:absolute;top:-6px;right:-6px;width:18px;height:18px;background:#c0392b;color:#fff;border:none;border-radius:50%;font-size:11px;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+.results-list{display:flex;flex-direction:column;gap:8px;margin-top:8px;}
+.result-row{display:flex;gap:8px;align-items:center;}
+.result-row input{flex:1;}
+.result-row .remove-result{background:none;border:none;color:#c0392b;cursor:pointer;font-size:16px;}
+.modal-actions{display:flex;gap:12px;justify-content:flex-end;margin-top:24px;}
+.status{padding:12px 20px;border-radius:8px;font-weight:600;margin-bottom:16px;display:none;}
+.status.show{display:block;}
+.status.ok{background:#d4edda;color:#155724;}
+.status.err{background:#f8d7da;color:#721c24;}
+</style>
+</head>
+<body>
+
+<h1>Portfolio Manager</h1>
+<p class="subtitle">Gestisci i tuoi progetti. Drag per riordinare, click per modificare.</p>
+<div class="status" id="status"></div>
+
+<div class="projects-list" id="projectsList"></div>
+<button class="btn primary" onclick="openNew()">+ Add project</button>
+
+<!-- Edit Modal -->
+<div class="modal" id="modal">
+<div class="modal-box">
+  <h2 id="modalTitle">Edit Project</h2>
+  <input type="hidden" id="fId">
+  <div class="field"><label>Name</label><input id="fName" placeholder="Project name"></div>
+  <div class="field-row">
+    <div class="field"><label>Category</label><input id="fCategory" placeholder="UX Design"></div>
+    <div class="field"><label>Year</label><input id="fYear" placeholder="2024"></div>
+  </div>
+  <div class="field-row">
+    <div class="field"><label>Client</label><input id="fClient" placeholder="Client name"></div>
+    <div class="field"><label>Role</label><input id="fRole" placeholder="Your role"></div>
+  </div>
+  <div class="field"><label>Tools (comma separated)</label><input id="fTools" placeholder="Figma, Adobe CC, Prototyping"></div>
+  <div class="field"><label>Short Description</label><textarea id="fDesc" rows="2"></textarea></div>
+  <div class="field"><label>Long Description</label><textarea id="fLongDesc" rows="4"></textarea></div>
+  <div class="field"><label>Cover Image Path</label><input id="fCover" placeholder="img/projects/slug/cover.jpg"></div>
+  <div class="field"><label>Hero Image Path</label><input id="fHero" placeholder="img/projects/slug/hero.jpg"></div>
+  <div class="field">
+    <label>Gallery Images</label>
+    <div class="gallery-list" id="galleryList"></div>
+    <button class="btn" onclick="addGallery()" style="margin-top:8px;">+ Add image</button>
+  </div>
+  <div class="field">
+    <label>Results</label>
+    <div class="results-list" id="resultsList"></div>
+    <button class="btn" onclick="addResult()" style="margin-top:8px;">+ Add result</button>
+  </div>
+  <div class="field"><label>Live Project URL (optional)</label><input id="fLink" placeholder="https://..."></div>
+  <div class="modal-actions">
+    <button class="btn" onclick="closeModal()">Cancel</button>
+    <button class="btn primary" onclick="saveProject()">Save</button>
+  </div>
+</div>
+</div>
+
+<script>
+var projects = [];
+
+function init(){
+  fetch('data/projects.json').then(function(r){return r.json();}).then(function(d){
+    projects = d;
+    render();
+  }).catch(function(){
+    projects = [];
+    render();
+  });
+}
+
+function render(){
+  var list = document.getElementById('projectsList');
+  list.innerHTML = '';
+  projects.sort(function(a,b){return a.order - b.order;});
+  projects.forEach(function(p,i){
+    var row = document.createElement('div');
+    row.className = 'project-row';
+    row.innerHTML = '<div class="order">' + (i+1) + '</div>'
+      + '<div class="cover" style="background-image:url(' + p.cover + ')"></div>'
+      + '<div class="info"><div class="name">' + p.name + '</div><div class="cat">' + p.category + ' &middot; ' + p.year + '</div></div>'
+      + '<div class="actions"><button class="btn" onclick="openEdit(\'' + p.id + '\')">Edit</button><button class="btn danger" onclick="deleteProject(\'' + p.id + '\')">Delete</button></div>';
+    list.appendChild(row);
+  });
+}
+
+function openNew(){
+  document.getElementById('modalTitle').textContent = 'New Project';
+  document.getElementById('fId').value = '';
+  document.getElementById('fName').value = '';
+  document.getElementById('fCategory').value = '';
+  document.getElementById('fYear').value = '';
+  document.getElementById('fClient').value = '';
+  document.getElementById('fRole').value = '';
+  document.getElementById('fTools').value = '';
+  document.getElementById('fDesc').value = '';
+  document.getElementById('fLongDesc').value = '';
+  document.getElementById('fCover').value = '';
+  document.getElementById('fHero').value = '';
+  document.getElementById('fLink').value = '';
+  document.getElementById('galleryList').innerHTML = '';
+  document.getElementById('resultsList').innerHTML = '';
+  document.getElementById('modal').classList.add('open');
+}
+
+function openEdit(id){
+  var p = projects.find(function(x){return x.id === id;});
+  if(!p) return;
+  document.getElementById('modalTitle').textContent = 'Edit: ' + p.name;
+  document.getElementById('fId').value = p.id;
+  document.getElementById('fName').value = p.name;
+  document.getElementById('fCategory').value = p.category;
+  document.getElementById('fYear').value = p.year;
+  document.getElementById('fClient').value = p.client;
+  document.getElementById('fRole').value = p.role;
+  document.getElementById('fTools').value = p.tools.join(', ');
+  document.getElementById('fDesc').value = p.description;
+  document.getElementById('fLongDesc').value = p.longDescription;
+  document.getElementById('fCover').value = p.cover;
+  document.getElementById('fHero').value = p.hero;
+  document.getElementById('fLink').value = p.link || '';
+  var gl = document.getElementById('galleryList');
+  gl.innerHTML = '';
+  (p.gallery||[]).forEach(function(img){addGallery(img);});
+  var rl = document.getElementById('resultsList');
+  rl.innerHTML = '';
+  (p.results||[]).forEach(function(r){addResult(r.label,r.value);});
+  document.getElementById('modal').classList.add('open');
+}
+
+function closeModal(){
+  document.getElementById('modal').classList.remove('open');
+}
+
+function addGallery(val){
+  var list = document.getElementById('galleryList');
+  var input = document.createElement('input');
+  input.className = 'gallery-input';
+  input.placeholder = 'img/projects/slug/01.jpg';
+  input.value = val || '';
+  input.style.cssText = 'width:100%;padding:6px 10px;border:1px solid #ddd;border-radius:6px;font-size:13px;margin-bottom:4px;';
+  list.appendChild(input);
+}
+
+function addResult(label,value){
+  var list = document.getElementById('resultsList');
+  var row = document.createElement('div');
+  row.className = 'result-row';
+  row.innerHTML = '<input placeholder="Label" value="' + (label||'') + '"><input placeholder="Value" value="' + (value||'') + '"><button class="remove-result" onclick="this.parentElement.remove()">&times;</button>';
+  list.appendChild(row);
+}
+
+function saveProject(){
+  var id = document.getElementById('fId').value;
+  var name = document.getElementById('fName').value;
+  if(!name){alert('Name is required');return;}
+  var slug = id || name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-+$/,'');
+
+  var gallery = [];
+  document.querySelectorAll('#galleryList input').forEach(function(inp){
+    if(inp.value.trim()) gallery.push(inp.value.trim());
+  });
+
+  var results = [];
+  document.querySelectorAll('#resultsList .result-row').forEach(function(row){
+    var inputs = row.querySelectorAll('input');
+    if(inputs[0].value.trim()) results.push({label:inputs[0].value.trim(), value:inputs[1].value.trim()});
+  });
+
+  var proj = {
+    id: slug,
+    name: name,
+    category: document.getElementById('fCategory').value,
+    year: document.getElementById('fYear').value,
+    client: document.getElementById('fClient').value,
+    role: document.getElementById('fRole').value,
+    tools: document.getElementById('fTools').value.split(',').map(function(t){return t.trim();}),
+    description: document.getElementById('fDesc').value,
+    longDescription: document.getElementById('fLongDesc').value,
+    cover: document.getElementById('fCover').value,
+    hero: document.getElementById('fHero').value,
+    gallery: gallery,
+    results: results,
+    link: document.getElementById('fLink').value,
+    order: 0
+  };
+
+  if(id){
+    var idx = projects.findIndex(function(p){return p.id === id;});
+    if(idx >= 0){proj.order = projects[idx].order; projects[idx] = proj;}
+  } else {
+    proj.order = projects.length + 1;
+    projects.push(proj);
+  }
+
+  saveToServer();
+  closeModal();
+  render();
+}
+
+function deleteProject(id){
+  if(!confirm('Delete this project?')) return;
+  projects = projects.filter(function(p){return p.id !== id;});
+  projects.forEach(function(p,i){p.order = i + 1;});
+  saveToServer();
+  render();
+}
+
+function saveToServer(){
+  var status = document.getElementById('status');
+  fetch('/api/save', {
+    method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body: JSON.stringify(projects)
+  }).then(function(r){
+    if(r.ok){
+      status.className = 'status show ok';
+      status.textContent = 'Saved!';
+    } else {
+      status.className = 'status show err';
+      status.textContent = 'Error saving. Downloading JSON instead...';
+      downloadJSON();
+    }
+    setTimeout(function(){status.classList.remove('show');}, 3000);
+  }).catch(function(){
+    status.className = 'status show err';
+    status.textContent = 'No server — downloading JSON file.';
+    downloadJSON();
+    setTimeout(function(){status.classList.remove('show');}, 3000);
+  });
+}
+
+function downloadJSON(){
+  var blob = new Blob([JSON.stringify(projects, null, 2)], {type:'application/json'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'projects.json';
+  a.click();
+}
+
+init();
+</script>
+</body>
+</html>

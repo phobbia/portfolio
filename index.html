@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michele Arleo — Art Director</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/aileron" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Draggable.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/InertiaPlugin.min.js"></script>
+</head>
+<body>
+
+<div id="spbar"></div>
+<canvas id="cursor-trail"></canvas>
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+
+<div id="loader">
+  <div id="l-num">0</div>
+  <div id="l-name">
+    <div class="ll">MICHELE ARLEO</div>
+    <div class="lr">Art Director &amp; UI Designer<br>Varese, IT — Lugano, CH</div>
+  </div>
+  <div id="l-bar"></div>
+</div>
+
+<main>
+<nav id="nav">
+  <a href="#" class="n-logo">Michele Arleo</a>
+  <ul class="n-links">
+    <li><a href="#proj">Work</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="n-dot">Available</div>
+</nav>
+
+<section id="hero">
+  <div id="h-title">
+    <div id="hLine">
+      <div class="h-line"><span class="hc">VISUAL</span><span class="hc sp"></span><span class="hc">/</span><span class="hc sp"></span><span class="hc">BRAND</span></div>
+      <div class="h-line"><span class="hc">&amp;</span><span class="hc sp"></span><span class="hc">UI</span><span class="hc sp"></span><span class="hc">DESIGNER</span></div>
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;width:100%;">
+        <div class="h-line h-line-last"><span class="hc font-lora font-lora-cap">F</span><span class="hc font-lora">REELANCE</span></div>
+        <div class="h-scr-inline">
+          <div class="h-scr-line" id="hScrl"></div>
+          <span>Scroll</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="h-bot" id="hBot">
+    <div id="chip-field">
+      <span class="chip">UX/UI</span>
+      <span class="chip">Digital Art Director</span>
+      <span class="chip">Brand Designer</span>
+      <span class="chip">LIFE Design Festival</span>
+      <span class="chip">ADCI Local Ambassador</span>
+      <span class="chip">No, the logo doesn't need to be bigger</span>
+      <span class="chip">It won't take 5 minutes</span>
+      <span class="chip">Yes, this is a real job</span>
+      <span class="chip">I pick the font</span>
+      <span class="chip">White is a color</span>
+      <span class="chip">No, it's not Canva</span>
+      <span class="chip">The brief was different</span>
+      <span class="chip">I don't do logos for 50€</span>
+      <span class="chip">Kerning matters</span>
+      <span class="chip">Freelance doesn't mean free</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="statement"><div class="stmt-sweep"></div>
+  <div class="lbl" id="sLbl">Manifesto</div>
+  <div id="stmt-block">
+    <p class="stmt">IL DESIGN NON &Egrave; DECORAZIONE.<br>&Egrave; IL LINGUAGGIO PI&Ugrave; CHIARO<br>PER SPOSTARE COME LE PERSONE<br>PENSANO &mdash; E AGISCONO.</p>
+  </div>
+
+<div class="section-sep sep-1 sep-right" aria-hidden="true"><svg width="176" height="176" viewBox="0 0 176 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M172.813 46.753L175.179 78.4551C176.497 92.9213 173.488 113.483 161.819 132.277C150.049 151.233 127.216 174.908 96.5221 175.261C87.4368 175.365 76.9663 164.762 79.4663 157.262C80.3146 154.717 88.9387 161.515 91.1292 160.589C97.6725 157.824 106.037 151.622 103.636 124.218L55.9069 128.112C24.8923 129.726 4.29964 105.448 2.61715 82.9107L0.544917 50.3438C-1.13758 27.8061 24.501 16.409 47.4446 14.7563L124.353 0.475534C147.297 -1.17719 170.976 6.07299 172.813 46.753Z" fill="black"/>
+<path d="M114.947 2.10272C135.733 0.578624 153.819 16.1935 155.344 36.9797L157.631 68.1672C158.861 81.9128 156.047 101.58 145.087 119.55C134.079 137.599 114.909 153.842 83.6436 160.659C82.6367 160.879 81.6273 160.297 81.3125 159.316C80.9979 158.335 81.4803 157.275 82.4268 156.867C89.9688 153.622 105.057 139.723 101.575 110.115L44.7861 114.281C24.0001 115.805 5.91412 100.19 4.38965 79.4045L2.10254 48.217C0.57836 27.4308 16.1933 9.34482 36.9795 7.8205L114.947 2.10272Z" fill="#00FF9D" stroke="black" stroke-width="4" stroke-linejoin="round"/>
+<rect x="121.717" y="67.0847" width="92.4199" height="13.1985" rx="6.59925" transform="rotate(175.37 121.717 67.0847)" fill="black" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+<rect x="80.1527" y="43.4664" width="52.9609" height="13.1985" rx="6.59925" transform="rotate(175.37 80.1527 43.4664)" fill="black" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+</svg></div>
+</section>
+
+<div class="mq-wrap"><div class="mq" id="mq1">
+  <div class="mq-t" id="mq1t">
+    <span class="mq-i">Potenza</span><span class="mq-sep"></span>
+    <span class="mq-i">Milan</span><span class="mq-sep"></span>
+    <span class="mq-i">Lugano</span><span class="mq-sep"></span>
+    <span class="mq-i">Oslo</span><span class="mq-sep"></span>
+    <span class="mq-i">Bologna</span><span class="mq-sep"></span>
+    <span class="mq-i">Varese</span><span class="mq-sep"></span>
+    <span class="mq-i">Venice</span><span class="mq-sep"></span>
+    <span class="mq-i">Genoa</span><span class="mq-sep"></span>
+  </div>
+</div>
+
+<!--<section id="proj">
+  <div class="proj-hd">
+    <div>
+      <div class="lbl" id="projLbl">Portfolio</div>
+      <div class="sec-title" id="projTitle">SELECTED WORK.</div>
+    </div>
+    <div class="proj-meta" id="projMeta">2019&ndash;2025 &middot; Scroll &rarr;</div>
+  </div>
+  <div id="proj-track">
+    <div class="pc"><div class="pc-img g1"></div><div class="pc-ov"><div class="pc-cat">UX Design</div><div class="pc-name">Citypop</div><div class="pc-cta">View project &rarr;</div></div></div>
+    <div class="pc"><div class="pc-img g2"></div><div class="pc-ov"><div class="pc-cat">Web Platform</div><div class="pc-name">Artisa Group</div><div class="pc-cta">View project &rarr;</div></div></div>
+    <div class="pc"><div class="pc-img g3"></div><div class="pc-ov"><div class="pc-cat">Website</div><div class="pc-name">Suglio Business Center</div><div class="pc-cta">View project &rarr;</div></div></div>
+    <div class="pc"><div class="pc-img g4"></div><div class="pc-ov"><div class="pc-cat">E-Commerce</div><div class="pc-name">Interior Be</div><div class="pc-cta">View project &rarr;</div></div></div>
+    <div class="pc"><div class="pc-img g5"></div><div class="pc-ov"><div class="pc-cat">App Concept</div><div class="pc-name">Foody App</div><div class="pc-cta">View project &rarr;</div></div></div>
+    <div class="pc"><div class="pc-img g6"></div><div class="pc-ov"><div class="pc-cat">Brand Identity</div><div class="pc-name">LIFE Festival</div><div class="pc-cta">View project &rarr;</div></div></div>
+    <div class="pc"><div class="pc-img g7"></div><div class="pc-ov"><div class="pc-cat">UI Design</div><div class="pc-name">NTT Data Dashboard</div><div class="pc-cta">View project &rarr;</div></div></div>
+  </div>
+  <div class="proj-cta-wrap" id="projCtaWrap">
+    <a href="#" class="cta-btn">View all projects &rarr;</a>
+  </div>
+</section>-->
+
+
+<!-- ═══ ALT B — Three.js WebGL Gallery ═══ -->
+<section id="proj-b">
+  <div id="proj-b-sticky">
+    <canvas id="proj-b-canvas"></canvas>
+    <div id="proj-b-hd">
+      <div>
+        <div class="lbl" id="projLbl">Portfolio</div>
+        <div class="sec-title">SELECTED WORK.</div>
+      </div>
+    </div>
+    <div id="pb-hover-label">
+      <div id="pb-hover-label-cat"></div>
+      <div id="pb-hover-label-name"></div>
+      <div id="pb-hover-label-cta">Click to view →</div>
+    </div>
+    <div id="pb-cursor"></div>
+    <div id="proj-b-hint">
+      <div class="pb-hint-line"></div>
+      <span>scroll to explore</span>
+      <div class="pb-hint-line"></div>
+    </div>
+    <div id="proj-b-info">
+      <div id="proj-b-cat"></div>
+      <div id="proj-b-name"></div>
+    </div>
+    <div id="proj-b-count">01</div>
+    <div id="proj-b-cta"><a href="#" class="cta-btn">View all →</a></div>
+  </div>
+</section>
+
+
+<!-- ═══ ALT C — Scroll Reveal Stack ═══ -->
+<!--<section id="proj-c">
+  <div class="pc3-hd">
+    <div>
+      <div class="alt-tag">Alternative C &mdash; Scroll Reveal</div>
+      <div class="sec-title">SELECTED WORK.</div>
+    </div>
+    <div class="proj-meta">2019&ndash;2025 &middot; 07 projects</div>
+  </div>
+  <div class="pc3-stack-wrap">
+  <div class="pc3-item">
+    <div class="pc3-item-img-wrap">
+      <div class="pc3-item-img" style="background:linear-gradient(135deg,#1a0a0a,#5c1515,#8f2020);"></div>
+      <div class="pc3-item-clip"></div>
+    </div>
+    <div class="pc3-item-body">
+      <div class="pc3-item-num">01 / 07</div>
+      <div class="pc3-item-name">Citypop</div>
+      <div class="pc3-item-cat">UX Design</div>
+      <div class="pc3-item-desc">Redesign completo dell'experience per una piattaforma di musica urbana.</div>
+      <a href="#" class="pc3-item-link">View project &rarr;</a>
+    </div>
+  </div>
+  <div class="pc3-item">
+    <div class="pc3-item-img-wrap">
+      <div class="pc3-item-img" style="background:linear-gradient(135deg,#0a0f1a,#0e2040,#1a3a6a);"></div>
+      <div class="pc3-item-clip"></div>
+    </div>
+    <div class="pc3-item-body">
+      <div class="pc3-item-num">02 / 07</div>
+      <div class="pc3-item-name">Artisa Group</div>
+      <div class="pc3-item-cat">Web Platform</div>
+      <div class="pc3-item-desc">Piattaforma enterprise per la gestione di talenti nel settore artigianale.</div>
+      <a href="#" class="pc3-item-link">View project &rarr;</a>
+    </div>
+  </div>
+  <div class="pc3-item">
+    <div class="pc3-item-img-wrap">
+      <div class="pc3-item-img" style="background:linear-gradient(135deg,#0e1a06,#1e3c0a,#2e5c10);"></div>
+      <div class="pc3-item-clip"></div>
+    </div>
+    <div class="pc3-item-body">
+      <div class="pc3-item-num">03 / 07</div>
+      <div class="pc3-item-name">Suglio</div>
+      <div class="pc3-item-cat">Website</div>
+      <div class="pc3-item-desc">Identity e sito per un business center di lusso nel Canton Ticino.</div>
+      <a href="#" class="pc3-item-link">View project &rarr;</a>
+    </div>
+  </div>
+  <div class="pc3-item">
+    <div class="pc3-item-img-wrap">
+      <div class="pc3-item-img" style="background:linear-gradient(135deg,#12061a,#280c3c,#3e1260);"></div>
+      <div class="pc3-item-clip"></div>
+    </div>
+    <div class="pc3-item-body">
+      <div class="pc3-item-num">04 / 07</div>
+      <div class="pc3-item-name">Interior Be</div>
+      <div class="pc3-item-cat">E-Commerce</div>
+      <div class="pc3-item-desc">Shop online per interior design di fascia alta, con configuratore 3D.</div>
+      <a href="#" class="pc3-item-link">View project &rarr;</a>
+    </div>
+  </div>
+  <div class="pc3-item">
+    <div class="pc3-item-img-wrap">
+      <div class="pc3-item-img" style="background:linear-gradient(135deg,#061410,#0c2e20,#124830);"></div>
+      <div class="pc3-item-clip"></div>
+    </div>
+    <div class="pc3-item-body">
+      <div class="pc3-item-num">05 / 07</div>
+      <div class="pc3-item-name">Foody App</div>
+      <div class="pc3-item-cat">App Concept</div>
+      <div class="pc3-item-desc">App concept per la scoperta di ristoranti locali con realtà aumentata.</div>
+      <a href="#" class="pc3-item-link">View project &rarr;</a>
+    </div>
+  </div>
+  <div class="pc3-item">
+    <div class="pc3-item-img-wrap">
+      <div class="pc3-item-img" style="background:linear-gradient(135deg,#1a0e36,#3c2080,#5C45FF);"></div>
+      <div class="pc3-item-clip"></div>
+    </div>
+    <div class="pc3-item-body">
+      <div class="pc3-item-num">06 / 07</div>
+      <div class="pc3-item-name">LIFE Festival</div>
+      <div class="pc3-item-cat">Brand Identity</div>
+      <div class="pc3-item-desc">Il primo festival di design mai nato in Basilicata. Identità visiva completa.</div>
+      <a href="#" class="pc3-item-link">View project &rarr;</a>
+    </div>
+  </div>
+  <div class="pc3-item">
+    <div class="pc3-item-img-wrap">
+      <div class="pc3-item-img" style="background:linear-gradient(135deg,#0a0f1a,#1a2a4a,#0e3060);"></div>
+      <div class="pc3-item-clip"></div>
+    </div>
+    <div class="pc3-item-body">
+      <div class="pc3-item-num">07 / 07</div>
+      <div class="pc3-item-name">NTT Dashboard</div>
+      <div class="pc3-item-cat">UI Design</div>
+      <div class="pc3-item-desc">Dashboard analytics per team enterprise di NTT DATA Italia.</div>
+      <a href="#" class="pc3-item-link">View project &rarr;</a>
+    </div>
+  </div>
+  </div>
+  <div style="padding:48px 64px 0;display:flex;justify-content:flex-end;">
+    <a href="#" class="cta-btn">View all projects &rarr;</a>
+  </div>
+</section>-->
+
+<div class="section-sep sep-2 sep-left" aria-hidden="true"><svg width="169" height="149" viewBox="0 0 169 149" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M168.814 73.0919C165.32 118.902 114.683 144.865 86.2416 147.622C39.9094 156.351 23.395 114.155 23.395 74.5714C23.395 34.988 13.762 6.57477 98.6274 0.14271C133.033 -2.46493 172.025 30.9975 168.814 73.0919Z" fill="black"/>
+<path d="M147.712 77.328C147.712 116.911 114.646 149 73.8562 149C33.0665 149 0 116.911 0 77.328C0 37.7446 33.0665 5.65589 73.8562 5.65589C114.646 5.65589 147.712 37.7446 147.712 77.328Z" fill="#00983F"/>
+<path d="M142.208 77.328C142.208 40.9521 111.771 11.1691 73.8562 11.1691C35.9418 11.1691 5.50481 40.9521 5.50481 77.328C5.50481 113.704 35.9418 143.487 73.8562 143.487V149C33.0665 149 0 116.911 0 77.328C0 37.7446 33.0665 5.65589 73.8562 5.65589C114.646 5.65589 147.712 37.7446 147.712 77.328C147.712 116.911 114.646 149 73.8562 149V143.487C111.771 143.487 142.208 113.704 142.208 77.328Z" fill="black"/>
+<path d="M89.8278 111.091C65.2411 120.353 48.1911 114.729 37.3195 106.316C31.9846 102.188 28.255 97.4839 25.8611 93.8293C24.6606 91.9966 23.7851 90.4108 23.2029 89.2672C22.9116 88.695 22.6926 88.2317 22.5426 87.9015C22.4677 87.7366 22.4096 87.6048 22.3684 87.5089C22.3478 87.4611 22.3312 87.4219 22.3188 87.3924C22.3127 87.3777 22.3079 87.3649 22.3038 87.3549C22.3018 87.35 22.2995 87.3455 22.2979 87.3418C22.2971 87.3399 22.2957 87.3359 22.2957 87.3359C22.2975 87.3326 22.3905 87.2919 25.6911 85.9417L22.2941 87.3317C21.5278 85.4525 22.4278 83.3068 24.3041 82.5393C26.1774 81.7732 28.3154 82.6704 29.0849 84.5434L29.088 84.549C29.0914 84.5571 29.0981 84.5746 29.1092 84.6004C29.1315 84.6523 29.17 84.7387 29.2239 84.8573C29.3317 85.0947 29.5033 85.4596 29.742 85.9285C30.22 86.8674 30.9634 88.2177 31.9982 89.7974C34.0749 92.9679 37.2811 96.9969 41.8069 100.499C50.6571 107.348 65.0299 112.579 87.2438 104.211C98.449 99.9893 105.651 94.5641 110.254 88.9731C114.853 83.3867 117.002 77.4579 117.837 71.9985C118.675 66.5093 118.183 61.4827 117.466 57.8071C117.109 55.9771 116.702 54.5041 116.389 53.5046C116.233 53.0055 116.101 52.6263 116.013 52.3819C115.968 52.2598 115.935 52.1713 115.915 52.1187C115.905 52.0925 115.898 52.0751 115.894 52.067C115.893 52.0643 115.892 52.0619 115.892 52.0619L115.828 51.8934C115.186 50.0584 116.088 48.0214 117.906 47.2779C119.782 46.5106 121.924 47.4118 122.691 49.2909L119.293 50.6804L122.692 49.2951L122.699 49.3136C122.703 49.3236 122.708 49.3364 122.714 49.3511C122.726 49.3808 122.742 49.4204 122.76 49.4689C122.798 49.5662 122.849 49.7013 122.911 49.8715C123.034 50.212 123.202 50.6954 123.393 51.3062C123.775 52.5268 124.254 54.2652 124.67 56.3982C125.499 60.6497 126.093 66.561 125.093 73.1104C124.088 79.6896 121.472 86.9013 115.917 93.6495C110.365 100.393 102.023 106.497 89.8278 111.091Z" fill="black"/>
+<path d="M92.2814 64.8221C93.9294 60.6426 94.3428 55.3564 93.2462 49.9267C92.1495 44.4971 89.7172 39.7876 86.5769 36.5782C83.4511 33.3836 79.4293 31.5118 75.3001 32.3484C71.1708 33.1849 68.1916 36.475 66.5513 40.6351C64.9033 44.8146 64.4899 50.1007 65.5865 55.5303C66.6832 60.9599 69.1155 65.6696 72.2559 68.879C75.3816 72.0736 79.4034 73.9454 83.5326 73.1088C87.6619 72.2723 90.6411 68.9822 92.2814 64.8221Z" fill="white"/>
+<path d="M91.8977 50.2001C90.846 44.9929 88.5226 40.5358 85.5944 37.543C82.6678 34.552 79.0919 32.9864 75.5728 33.6993C72.0538 34.4124 69.3672 37.2466 67.8315 41.1416C66.2948 45.0389 65.8837 50.0498 66.9354 55.2571C67.9872 60.4644 70.3104 64.9215 73.2387 67.9143C76.1653 70.9052 79.7405 72.4709 83.2595 71.7581C86.7786 71.0451 89.4658 68.2107 91.0017 64.3157C92.5383 60.4184 92.9494 55.4073 91.8977 50.2001ZM94.5954 49.6535C95.7369 55.3054 95.3211 60.8671 93.5619 65.3287C91.817 69.7538 88.5445 73.4998 83.8052 74.46C79.066 75.42 74.5977 73.2421 71.2729 69.8442C67.9206 66.4181 65.3792 61.4556 64.2377 55.8037C63.0962 50.1518 63.512 44.5902 65.2712 40.1286C67.0161 35.7036 70.2879 31.9577 75.0271 30.9974C79.7663 30.0373 84.2345 32.2153 87.5594 35.6132C90.9117 39.0393 93.4539 44.0016 94.5954 49.6535Z" fill="black"/>
+<path d="M85.8442 37.543C88.4458 40.4511 91.3117 45.399 92.2814 50.2001C93.8874 58.1513 91.6283 66.3933 87.6182 69.977C82.8001 68.5073 78.2304 62.8609 76.9272 56.4085C75.1938 47.8258 79.1859 38.8919 85.8442 37.543Z" fill="black"/>
+<path d="M68.4273 73.0919C70.0753 68.9124 70.4886 63.6263 69.392 58.1966C68.2954 52.767 65.863 48.0574 62.7227 44.848C59.5969 41.6535 55.5752 39.7817 51.4459 40.6182C47.3167 41.4548 44.3374 44.7449 42.6971 48.905C41.0491 53.0845 40.6358 58.3705 41.7324 63.8002C42.829 69.2298 45.2613 73.9395 48.4017 77.1489C51.5275 80.3434 55.5492 82.2152 59.6785 81.3787C63.8077 80.5421 66.7869 77.252 68.4273 73.0919Z" fill="white"/>
+<path d="M68.0435 58.4699C66.9918 53.2627 64.6685 48.8056 61.7402 45.8128C58.8136 42.8218 55.2377 41.2563 51.7186 41.9692C48.1996 42.6822 45.5131 45.5165 43.9773 49.4114C42.4406 53.3088 42.0296 58.3197 43.0813 63.527C44.133 68.7343 46.4563 73.1913 49.3846 76.1841C52.3111 79.175 55.8863 80.7407 59.4053 80.0279C62.9244 79.315 65.6117 76.4806 67.1475 72.5855C68.6842 68.6882 69.0952 63.6772 68.0435 58.4699ZM70.7413 57.9234C71.8828 63.5752 71.467 69.1369 69.7077 73.5985C67.9629 78.0236 64.6904 81.7697 59.951 82.7298C55.2118 83.6898 50.7435 81.5119 47.4187 78.114C44.0664 74.688 41.5251 69.7254 40.3835 64.0736C39.242 58.4217 39.6578 52.86 41.417 48.3984C43.1619 43.9734 46.4337 40.2275 51.1729 39.2673C55.9122 38.3072 60.3803 40.4852 63.7052 43.8831C67.0575 47.3092 69.5997 52.2715 70.7413 57.9234Z" fill="black"/>
+<path d="M61.9957 45.1116C64.5973 48.1658 67.4576 52.1496 68.4273 57.1918C70.0333 65.5429 69.2816 74.4273 65.2712 78.191C60.4535 76.6472 54.3766 70.7754 53.0735 63.9991C51.3401 54.9851 55.3323 46.5295 61.9904 45.1127L61.9957 45.1116Z" fill="black"/>
+</svg></div>
+
+
+
+<section id="about">
+  <div class="about-l" id="aboutL">
+    <div class="lbl" id="aboutLbl">Chi Sono</div>
+    <div class="ab-h">CRAFT.<br>VISION.<br>FIRE.</div>
+    <div class="stats">
+      <div><div class="sn" data-target="14">0</div><div class="sl">Anni di Esperienza</div></div>
+      <div><div class="sn" data-target="2">0</div><div class="sl">Edizione LIFE Festival</div></div>
+      <div><div class="sn">SKY</div><div class="sl">Unipol &middot; NTT DATA</div></div>
+      <div><div class="sn">#1</div><div class="sl">ADCI Amb. Basilicata</div></div>
+    </div>
+  </div>
+  <div class="about-r" id="aboutR">
+    <p class="ab-p">Primo <strong>ADCI Ambassador</strong> in Basilicata. Fondatore del <strong>LIFE Design Festival</strong> a Potenza &mdash; il primo festival di design mai nato nella regione, ora alla seconda edizione con <strong>ospiti internazionali</strong>.</p>
+    <p class="ab-p">Sono <strong>Michele Arleo</strong>, Art Director e UX/UI Designer tra <strong>Varese e Lugano</strong>. Ho lavorato per Sky, Unipol, NTT DATA e per brand che ti fanno venire voglia di raccontarli a cena.</p>
+    <p class="ab-p">Il design appartiene a tutti &mdash; non solo alle citt&agrave; che ce l&rsquo;hanno gi&agrave;.</p>
+    <div class="skills" id="skills">
+      <span class="sk">UX/UI</span><span class="sk">Art Direction</span>
+      <span class="sk">Brand Identity</span><span class="sk">Visual Design</span>
+      <span class="sk">Figma</span><span class="sk">Adobe CC</span>
+      <span class="sk">Prototyping</span><span class="sk">Design Systems</span>
+    </div>
+  </div>
+</section>
+
+<div class="mq-wrap"><div class="mq" id="mq2">
+  <div class="mq-t" id="mq2t">
+    <span class="mq-i">Stai andando bene</span><span class="mq-sep"></span>
+    <span class="mq-i">Continua a scrollare</span><span class="mq-sep"></span>
+    <span class="mq-i">Non fermarti adesso</span><span class="mq-sep"></span>
+    <span class="mq-i">Quasi quasi ti convinco</span><span class="mq-sep"></span>
+    <span class="mq-i">Ancora un po&rsquo;</span><span class="mq-sep"></span>
+    <span class="mq-i">Dai che vale la pena</span><span class="mq-sep"></span>
+    <span class="mq-i">Ci sono cose importanti gi&ugrave;</span><span class="mq-sep"></span>
+    <span class="mq-i">Fidati di me</span><span class="mq-sep"></span>
+    <span class="mq-i">Stai andando bene</span><span class="mq-sep"></span>
+    <span class="mq-i">Continua a scrollare</span><span class="mq-sep"></span>
+    <span class="mq-i">Non fermarti adesso</span><span class="mq-sep"></span>
+    <span class="mq-i">Quasi quasi ti convinco</span><span class="mq-sep"></span>
+    <span class="mq-i">Ancora un po&rsquo;</span><span class="mq-sep"></span>
+    <span class="mq-i">Dai che vale la pena</span><span class="mq-sep"></span>
+    <span class="mq-i">Ci sono cose importanti gi&ugrave;</span><span class="mq-sep"></span>
+    <span class="mq-i">Fidati di me</span><span class="mq-sep"></span>
+  </div>
+</div>
+</div>
+
+
+
+
+
+<section id="festival">
+  <div id="fest-trail"></div>
+  <div class="fest-l" id="festL">
+    <div class="lbl" id="festLbl">Side Project &mdash; Founder</div>
+    <div class="sec-title" id="festTitle">LIFE<br>FESTIVAL.</div>
+  </div>
+  <div class="fest-r" id="festR">
+    <p class="fest-p"><strong>LIFE Design Festival</strong> &egrave; il primo festival di design mai nato in Basilicata. Ora alla seconda edizione con ospiti internazionali. Nato da una rabbia silenziosa e da tanto amore per una regione dimenticata.</p>
+    <a href="https://lifedesignfestival.it" target="_blank" class="cta-btn">Visita lifedesignfestival.it &rarr;</a>
+  </div>
+
+<div class="section-sep sep-3 sep-right" aria-hidden="true"><svg width="145" height="175" viewBox="0 0 145 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M111.091 8.89041C110.831 9.30667 110.384 9.56449 109.892 9.59085C87.1285 10.8104 58.5352 31.3059 37.7754 63.7623C17.5524 95.3794 10.3852 129.518 17.3355 151.587C17.6812 152.685 16.7349 153.792 15.5995 153.574L11.7641 152.839C10.2205 152.543 9.6263 154.567 10.8891 155.499L30.196 169.915C53.4456 185.649 94.5436 163.652 121.976 120.771C149.408 77.8897 152.811 30.3612 129.578 14.6533L115.86 5.34331C115.165 4.85873 113.82 4.52325 113.372 5.23994L111.091 8.89041Z" fill="black"/>
+<path d="M104.428 107.373C132.437 65.0006 137.238 18.8942 115.152 4.39156C93.0658 -10.1111 52.4557 12.4814 24.447 54.8536C-3.56182 97.2258 -8.11836 143.425 13.9676 157.928C36.0542 172.431 76.4195 149.745 104.428 107.373Z" fill="#FFDC2F"/>
+<path d="M24.447 54.8536C52.4557 12.4814 93.0658 -10.1111 115.152 4.39156C137.238 18.8942 132.437 65.0006 104.428 107.373C76.4195 149.745 36.0542 172.431 13.9676 157.928C-8.11836 143.425 -3.56182 97.2258 24.447 54.8536ZM74.1508 12.1292C58.4665 20.8549 41.7994 36.554 28.103 57.2741C14.4108 77.9879 6.57887 99.4617 4.78389 117.282C2.96484 135.341 7.3847 148.358 16.3727 154.26C25.3563 160.159 39.0023 159.015 54.8371 150.15C70.4617 141.403 87.071 125.679 100.772 104.952C114.469 84.2314 122.362 62.7756 124.216 44.9761C126.094 26.937 121.726 13.9557 112.747 8.06001C103.759 2.15784 90.0481 3.28515 74.1508 12.1292Z" fill="black"/>
+<path d="M33.9931 61.8579C54.9973 30.1692 84.2147 12.4629 99.2518 22.3098C114.288 32.1574 109.45 65.8286 88.4459 97.5171C67.4417 129.206 38.2249 146.912 23.1878 137.065C8.15142 127.218 12.9892 93.5463 33.9931 61.8579ZM71.0462 30.0787C59.8751 36.8486 47.7405 48.7126 37.5019 64.1593C27.2632 79.6063 21.0853 95.3709 19.2359 108.244C17.3356 121.471 20.1359 130.06 25.4992 133.572C30.8654 137.086 39.9143 136.252 51.3934 129.296C62.5644 122.526 74.6991 110.662 84.9377 95.2152C95.1764 79.7682 101.354 64.0041 103.203 51.1312C105.074 38.1102 102.39 29.5846 97.1902 25.971L96.9404 25.8027C91.5742 22.2889 82.5252 23.1222 71.0462 30.0787Z" fill="black"/>
+<path d="M83.6023 50.8664L83.118 51.5009C83.0583 51.579 83.0046 51.6608 82.9581 51.7461L82.9479 51.7656L82.936 51.7849L79.4062 57.4089C80.6094 58.4705 81.567 59.7799 82.2118 61.2484L82.4966 61.8964L81.8569 62.2042C80.2538 62.9767 78.6726 63.7247 77.1383 64.4677L76.565 64.7459L76.2047 64.22C75.7008 63.4836 75.402 62.919 74.9343 62.337C74.3343 61.6007 73.536 61.0477 72.6338 60.7428L72.6123 60.736L72.5917 60.7276C72.2293 60.5799 71.8315 60.5401 71.4459 60.6135C71.0636 60.6872 70.7106 60.8703 70.4293 61.1411C69.7396 61.8288 69.222 62.6676 68.9182 63.5888L68.8603 63.7744L68.8513 63.8018C67.4319 68.0135 66.2235 72.2931 65.2287 76.624L65.0326 77.4907L65.0278 77.5088C63.9682 81.7633 62.9347 86.0246 61.8226 90.2772L61.3404 92.0982L61.3389 92.1069C60.7498 94.2086 60.0175 96.2679 59.1535 98.2728C58.2896 100.48 56.7069 102.336 54.6595 103.543L54.6403 103.553C53.6402 104.105 52.5367 104.448 51.3976 104.56C50.2744 104.671 49.1408 104.556 48.0633 104.222C48.0518 104.219 48.0403 104.218 48.0302 104.216C46.7753 106.265 45.5499 108.195 44.276 110.288L44.2631 110.309L43.4954 111.478L36.863 107.242L41.3154 100.375C41.1501 100.198 40.9837 100.022 40.8153 99.8443C40.5195 99.5327 40.2173 99.215 39.9222 98.8877L39.9116 98.8755L39.901 98.8625C38.9596 97.7187 38.1884 96.4452 37.6125 95.0832L37.6143 95.0824C37.551 94.9436 37.5172 94.7945 37.5187 94.6432L37.5199 94.5371L37.5509 94.4348C37.5919 94.302 37.6563 94.1802 37.74 94.0749L37.8008 93.9993L37.8789 93.9415C39.4312 92.7931 40.9282 91.8178 42.4402 90.8334L43.3197 90.2613L43.5629 91.2776C43.7028 91.8606 43.8135 92.3046 44.0038 92.6866L44.0905 92.847L44.111 92.8818L44.127 92.918C44.7917 94.3954 45.9924 95.5693 47.4899 96.2027L47.5207 96.2162L47.5505 96.2323C48.0052 96.4752 48.5239 96.5786 49.0397 96.5306C49.5525 96.4827 50.0391 96.283 50.4397 95.9584C51.344 95.2119 52.0324 94.2377 52.4319 93.1375L52.4341 93.1315C53.6804 89.7928 54.7234 86.3825 55.5531 82.9178L55.5544 82.9118L55.5566 82.9049C56.2033 80.3996 56.8254 77.8893 57.4489 75.3753C58.0722 72.8621 58.6961 70.3444 59.3448 67.831C60.062 64.9807 60.9669 62.1798 62.0524 59.4476L62.1823 59.102C62.8597 57.3923 63.9364 55.8662 65.3253 54.6501L65.3469 54.6314C66.3296 53.8341 67.4993 53.2974 68.7474 53.0694C69.99 52.8425 71.2697 52.9291 72.4705 53.3216C72.5269 53.3369 72.5787 53.352 72.6262 53.3657C72.6323 53.3556 72.6386 53.345 72.6451 53.3345L72.653 53.3219L76.9749 46.6337L83.6023 50.8664Z" fill="black"/>
+</svg></div>
+</section>
+
+<section id="process">
+  <div class="proc-hd">
+    <div class="lbl" id="procLbl">Processo</div>
+    <div class="sec-title" id="procTitle">COME LAVORO.</div>
+  </div>
+  <div class="proc-stage">
+    <div class="proc-deck" id="procDeck">
+      <div class="fcard" data-idx="0">
+        <div class="fcard-img" style="background-image:url('https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&q=80');"></div>
+        <span class="fcard-badge">ascolto</span>
+      </div>
+      <div class="fcard" data-idx="1">
+        <div class="fcard-img" style="background-image:url('https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=600&q=80');"></div>
+        <span class="fcard-badge">strategia</span>
+      </div>
+      <div class="fcard" data-idx="2">
+        <div class="fcard-img" style="background-image:url('https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&q=80');"></div>
+        <span class="fcard-badge">design</span>
+      </div>
+      <div class="fcard" data-idx="3">
+        <div class="fcard-img" style="background-image:url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80');"></div>
+        <span class="fcard-badge">lancio</span>
+      </div>
+      <div class="fcard-drag-hint">drag</div>
+    </div>
+    <div class="proc-info" id="procInfo">
+      <div class="proc-info-label" id="procLabel">ASCOLTO</div>
+      <p class="proc-info-desc" id="procDesc">Ogni progetto inizia con silenzio e ascolto. Capisco prima di disegnare &mdash; perch&eacute; le domande giuste valgono pi&ugrave; delle risposte veloci.</p>
+    </div>
+  </div>
+  <div class="proc-hint" id="procHint">&#8592;&nbsp;&nbsp;trascina per sfogliare&nbsp;&nbsp;&#8594;</div>
+</section>
+
+
+<section id="kinetic">
+  <div class="kin-line from-left"><div class="kin-inner"><span class="kin-word">Design</span><span class="kin-sticker"><svg width="134" height="185" viewBox="0 0 134 185" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M85.4503 12.0016C79.1828 8.30853 71.4188 8.32988 64.1292 12.0409C61.292 13.4692 58.7197 15.3695 56.5259 17.6582C54.0649 17.8417 51.645 18.3971 49.3506 19.3048C49.0726 18.4484 48.727 17.6156 48.3173 16.8135C46.2683 12.8257 42.703 9.81575 38.4051 8.44632C34.1073 7.07685 29.429 7.45995 25.3996 9.51129C22.2405 11.1143 19.6619 13.6561 18.0258 16.7799C16.5318 17.1532 15.0848 17.694 13.7126 18.3917C8.92271 20.8301 5.2964 25.0519 3.63134 30.1283C1.96629 35.2047 2.39903 40.7198 4.83402 45.4604L4.89363 45.5763C1.29183 50.7561 -0.407139 57.0003 0.0825881 63.2581C0.1208 63.7793 0.129449 64.413 0.167021 65.1562C0.241931 69.3341 0.681453 73.4959 1.48086 77.5949C3.22244 86.4418 6.98077 96.2896 12.9418 107.66C13.0255 107.823 13.081 107.995 13.1603 108.16L22.9473 128.776C23.0159 128.91 23.084 129.042 23.1521 129.175C26.1802 135.046 31.2109 139.653 37.3523 142.179C43.4937 144.706 50.3486 144.988 56.702 142.977L70.5735 169.981C73.9348 176.508 79.7742 181.433 86.8103 183.675C93.847 185.918 101.506 185.295 108.107 181.945C111.382 180.289 114.295 178.006 116.68 175.23C119.065 172.453 120.874 169.238 122.003 165.771C123.148 162.309 123.591 158.659 123.306 155.033C123.02 151.407 122.013 147.877 120.341 144.645L106.469 117.641C111.831 113.694 115.618 107.995 117.16 101.559C118.701 95.1216 117.897 88.3624 114.889 82.4788L104.936 63.1041C104.713 62.5422 104.455 61.9941 104.165 61.4634C102.5 58.4623 101.012 55.3668 99.7081 52.1932C94.904 40.4118 95.0538 32.7056 95.1139 29.8038C95.1151 29.2625 95.1355 28.7817 95.1211 28.2646C95.0188 24.9597 94.0793 21.7375 92.3893 18.8953C90.6992 16.0531 88.3122 13.6827 85.4503 12.0016Z" fill="black"/>
+<path d="M96.0603 4.36294C89.7927 0.669899 82.0288 0.691248 74.7392 4.40227C71.902 5.83053 69.3297 7.73088 67.1359 10.0195C64.6748 10.203 62.255 10.7585 59.9606 11.6662C59.6826 10.8098 59.337 9.97693 58.9273 9.17489C56.8783 5.18703 53.3129 2.17712 49.0151 0.807688C44.7173 -0.561786 40.039 -0.178681 36.0096 1.87266C32.8505 3.47564 30.2719 6.01747 28.6358 9.14128C27.1418 9.51458 25.6948 10.0553 24.3226 10.7531C19.5327 13.1915 15.9064 17.4133 14.2413 22.4897C12.5763 27.5661 13.009 33.0812 15.444 37.8218L15.5036 37.9377C11.9018 43.1174 10.2028 49.3616 10.6926 55.6195C10.7308 56.1407 10.7394 56.7744 10.777 57.5176C10.8519 61.6955 11.2914 65.8572 12.0908 69.9563C13.8324 78.8031 17.5908 88.651 23.5518 100.022C23.6355 100.185 23.6909 100.356 23.7703 100.521L33.5572 121.137C33.6258 121.271 33.694 121.404 33.7621 121.536C36.7902 127.407 41.8209 132.014 47.9623 134.541C54.1037 137.067 60.9586 137.349 67.312 135.338L81.1835 162.343C84.5448 168.869 90.3842 173.794 97.4203 176.036C104.457 178.279 112.116 177.657 118.717 174.306C121.992 172.65 124.905 170.367 127.29 167.591C129.675 164.815 131.484 161.6 132.613 158.132C133.758 154.67 134.201 151.021 133.916 147.395C133.63 143.768 132.623 140.238 130.951 137.007L117.079 110.003C122.441 106.056 126.228 100.357 127.77 93.9207C129.311 87.483 128.507 80.7237 125.499 74.8402L115.546 55.4655C115.323 54.9036 115.065 54.3555 114.775 53.8247C113.11 50.8236 111.622 47.7282 110.318 44.5546C105.514 32.7731 105.664 25.067 105.724 22.1651C105.725 21.6238 105.745 21.1431 105.731 20.626C105.629 17.3211 104.689 14.0988 102.999 11.2567C101.309 8.41448 98.9222 6.04411 96.0603 4.36294Z" fill="#FFABDD"/>
+<path d="M36.3894 1.68534C40.3312 -0.200746 44.8516 -0.518973 49.0151 0.807688C53.3129 2.17712 56.8783 5.18703 58.9273 9.17489C59.337 9.97693 59.6826 10.8098 59.9606 11.6662C62.1116 10.8152 64.373 10.2738 66.6752 10.0582L67.1359 10.0195C69.3297 7.73088 71.902 5.83053 74.7392 4.40227L75.4235 4.06508C82.5122 0.693318 89.9885 0.78526 96.0603 4.36294C98.9222 6.04411 101.309 8.41448 102.999 11.2567C104.689 14.0988 105.629 17.3211 105.731 20.626L105.736 21.0086C105.736 21.3873 105.725 21.7592 105.724 22.1651L105.713 22.7653C105.665 26.0461 105.814 33.5094 110.318 44.5546C111.622 47.7282 113.11 50.8236 114.775 53.8247C115.065 54.3555 115.323 54.9036 115.546 55.4655L125.499 74.8402C128.507 80.7237 129.311 87.483 127.77 93.9207L127.619 94.5219C125.99 100.711 122.274 106.179 117.079 110.003L130.951 137.007C132.623 140.238 133.63 143.768 133.916 147.395L133.961 148.075C134.143 151.476 133.687 154.886 132.613 158.132C131.484 161.6 129.675 164.815 127.29 167.591L126.837 168.106C124.539 170.65 121.787 172.754 118.717 174.306C112.116 177.657 104.457 178.279 97.4203 176.036C90.6042 173.864 84.9107 169.174 81.5056 162.95L81.1835 162.343L67.312 135.338C60.9586 137.349 54.1037 137.067 47.9623 134.541C42.013 132.093 37.1056 127.693 34.0518 122.083L33.7621 121.536C33.694 121.404 33.6258 121.271 33.5572 121.137L23.7703 100.521C23.6909 100.356 23.6355 100.185 23.5518 100.022C17.5908 88.651 13.8324 78.8031 12.0908 69.9563C11.2914 65.8572 10.8519 61.6955 10.777 57.5176C10.7394 56.7744 10.7308 56.1407 10.6926 55.6195C10.2028 49.3616 11.9018 43.1174 15.5036 37.9377L15.444 37.8218C13.009 33.0812 12.5763 27.5661 14.2413 22.4897C15.9064 17.4133 19.5327 13.1915 24.3226 10.7531C25.5234 10.1425 26.7814 9.65218 28.0781 9.28905L28.6358 9.14128C30.2719 6.01747 32.8505 3.47564 36.0096 1.87266L36.3894 1.68534ZM37.9881 5.7416C35.6348 6.93579 33.7162 8.82809 32.5004 11.1494L31.5949 12.8782L29.6965 13.3528C28.5219 13.6463 27.3841 14.0713 26.305 14.62C22.5377 16.5382 19.6909 19.8569 18.385 23.8383C17.0797 27.8179 17.4204 32.1344 19.3236 35.8415L19.3827 35.9575L20.5737 38.2718L19.0875 40.4099C16.0544 44.7717 14.6269 50.0243 15.0383 55.282L15.0397 55.2924L15.0404 55.3031C15.0798 55.8414 15.1065 56.8276 15.1303 57.2991L15.1345 57.3699L15.1353 57.44C15.2057 61.3662 15.6192 65.2771 16.3703 69.1286C17.9546 77.1711 21.3534 86.2813 26.8746 96.9722L27.4161 98.0116L27.4324 98.0438C27.5702 98.312 27.6685 98.5547 27.7019 98.6367C27.7188 98.6782 27.725 98.6943 27.7289 98.7038L37.4725 119.227C37.5282 119.336 37.5839 119.444 37.6394 119.552C40.1933 124.503 44.4381 128.393 49.626 130.527C54.6527 132.595 60.2515 132.886 65.4864 131.354L65.9919 131.2L69.5109 130.086L85.0621 160.361L85.3336 160.872C88.1087 165.945 92.6903 169.812 98.1952 171.717L98.7487 171.901C104.687 173.794 111.158 173.27 116.739 170.437L116.744 170.435C119.507 169.037 121.966 167.11 123.978 164.768C125.99 162.426 127.515 159.715 128.466 156.793L128.469 156.783L128.473 156.773C129.438 153.857 129.81 150.784 129.57 147.734C129.329 144.682 128.482 141.713 127.076 138.996L127.07 138.984L111.514 108.7L114.488 106.51C119.026 103.17 122.228 98.3499 123.53 92.913C124.831 87.4785 124.152 81.778 121.619 76.8179L111.571 57.2589L111.494 57.0662C111.334 56.6651 111.151 56.2756 110.947 55.9007C109.204 52.7593 107.648 49.5193 106.283 46.1992L106.28 46.1885C101.178 33.6778 101.298 25.3325 101.366 22.0754C101.369 21.3579 101.386 21.1865 101.374 20.7458C101.292 18.1779 100.561 15.6761 99.2484 13.4695C97.9342 11.2595 96.0767 9.41367 93.846 8.10321L93.8412 8.10008C89.0424 5.27248 82.8824 5.13294 76.7232 8.2685L76.7055 8.27745C74.3107 9.48298 72.1397 11.0867 70.2888 13.0176L69.1321 14.2251L67.461 14.3494C65.4409 14.5 63.4541 14.9561 61.57 15.7015L57.2448 17.4129L55.8126 13.0023C55.6063 12.367 55.3507 11.7485 55.047 11.1528L54.9013 10.8778C53.3626 8.0588 50.7832 5.92986 47.6866 4.94318C44.4889 3.92433 41.0013 4.20771 37.9938 5.73873L37.9881 5.7416Z" fill="black"/>
+<path d="M41.9547 46.6669C41.8606 46.2284 40.4422 39.0734 47.0997 35.3011C53.9803 31.41 58.3951 38.3242 58.3951 38.3242C58.3951 38.3242 56.6634 30.0276 64.8694 26.2488C72.8239 22.5872 74.6994 29.5368 74.802 29.9383C74.769 29.4686 74.3166 21.8326 81.7973 18.024C88.3498 14.6881 91.6047 19.1644 91.6714 21.8472C91.7223 24.0735 90.7671 34.7985 97.4408 51.1621C86.5746 46.051 80.6251 54.1366 68.8352 61.7353C57.0451 69.3341 52.4948 63.1449 40.6194 62.8115C28.9705 62.4721 27.1812 67.8819 27.116 68.0847L26.9182 68.1253C25.7658 62.3817 25.9152 58.5556 25.7029 55.5041C25.4477 51.9114 26.3545 46.0707 32.5224 43.1219C39.5006 39.7823 41.8153 46.257 41.9547 46.6669Z" fill="black"/>
+<path d="M101.53 59.6447C102.602 59.0985 103.915 59.5214 104.464 60.5888L115.024 81.1457L115.195 81.4895C116.029 83.2173 116.532 85.086 116.678 87.0006C116.833 89.0428 116.58 91.0974 115.932 93.0476C115.287 94.998 114.261 96.8058 112.913 98.3673L112.912 98.3679C111.564 99.9269 109.924 101.212 108.081 102.15L103.426 104.52C103.115 104.679 102.836 104.898 102.605 105.164C102.381 105.425 102.21 105.727 102.103 106.051L102.102 106.054C101.995 106.376 101.954 106.716 101.98 107.054C102.002 107.346 102.076 107.632 102.197 107.899L102.252 108.012L102.253 108.014L120.347 143.235L120.516 143.574C121.344 145.277 121.845 147.12 121.992 149.01C122.15 151.027 121.904 153.057 121.267 154.983L121.266 154.987C120.626 156.911 119.61 158.694 118.277 160.232L118.276 160.232C116.945 161.769 115.325 163.035 113.505 163.956L113.502 163.957L113.5 163.959C111.683 164.883 109.703 165.448 107.671 165.62L107.669 165.62C105.635 165.79 103.59 165.563 101.649 164.952C99.7071 164.339 97.9069 163.352 96.3552 162.047C94.8027 160.742 93.5281 159.144 92.6043 157.344L74.5076 122.117C74.3554 121.821 74.1429 121.553 73.8833 121.335C73.6251 121.119 73.3236 120.953 72.9957 120.849L72.8708 120.813C72.5779 120.736 72.2729 120.71 71.9708 120.736L71.9676 120.736C71.6205 120.765 71.2803 120.863 70.9657 121.023L66.3138 123.391C62.7106 125.226 58.5456 125.625 54.6804 124.511L54.3072 124.398C50.3364 123.146 47.0386 120.379 45.1467 116.7C45.1361 116.679 45.1257 116.658 45.1159 116.638L35.3568 96.0712L35.2734 95.8701C34.9107 94.8563 35.3518 93.7127 36.3329 93.2115L36.3696 93.193L60.2743 80.8787C61.3435 80.328 62.6581 80.7449 63.2111 81.8098C63.7641 82.8748 63.3458 84.1849 62.2766 84.7357L40.1963 96.1097L49.0395 114.746C50.3988 117.373 52.7627 119.357 55.6225 120.259C58.4923 121.163 61.625 120.902 64.3292 119.525L68.9804 117.157C69.7952 116.742 70.6847 116.486 71.6004 116.409C72.4013 116.341 73.205 116.411 73.9764 116.613L74.3047 116.707L74.3085 116.709C75.1828 116.984 75.9932 117.428 76.6929 118.016L76.6942 118.017C77.3945 118.605 77.9715 119.327 78.3886 120.14L96.4852 155.367C97.145 156.652 98.0562 157.795 99.1675 158.73C100.278 159.663 101.568 160.372 102.964 160.812L103.226 160.892C104.543 161.272 105.926 161.408 107.305 161.293C108.773 161.169 110.206 160.76 111.522 160.09L111.528 160.087C112.843 159.422 114.014 158.507 114.976 157.396C115.937 156.287 116.669 155.003 117.128 153.621C117.584 152.241 117.759 150.789 117.646 149.349C117.534 147.908 117.134 146.505 116.471 145.223L116.468 145.218L98.3725 109.992C97.9552 109.181 97.7031 108.294 97.6329 107.384L97.6332 107.382C97.5728 106.589 97.6501 105.789 97.8634 105.02L97.963 104.692C98.2492 103.826 98.7039 103.024 99.302 102.33L99.3045 102.328C99.9001 101.64 100.626 101.07 101.443 100.654L106.097 98.284C107.436 97.6024 108.629 96.6681 109.607 95.536C110.585 94.4041 111.327 93.0961 111.793 91.6878L111.794 91.6865C112.261 90.2795 112.442 88.7991 112.33 87.3284C112.225 85.9521 111.864 84.6108 111.266 83.3714L111.143 83.1244L100.583 62.5662C100.034 61.4988 100.459 60.1908 101.53 59.6447Z" fill="black"/>
+<path d="M100.927 59.9497C101.991 59.3899 103.31 59.7957 103.872 60.8558C104.435 61.916 104.027 63.2298 102.963 63.7898L63.7699 84.4105C62.7055 84.9703 61.3865 84.5645 60.8243 83.5044C60.2622 82.4442 60.6697 81.1304 61.734 80.5704L100.927 59.9497Z" fill="black"/>
+<path d="M107.185 72.205C108.253 71.6518 109.569 72.0656 110.125 73.1292C110.68 74.1929 110.265 75.5039 109.197 76.0572L44.736 109.449C43.6681 110.002 42.3519 109.589 41.7964 108.525C41.241 107.461 41.6564 106.15 42.7242 105.597L107.185 72.205Z" fill="black"/>
+<path d="M103.393 144.723C106.828 142.975 111.201 144.038 113.005 147.55C114.811 151.063 113.115 155.215 109.68 156.963C106.245 158.712 101.872 157.648 100.067 154.137C98.2621 150.625 99.9568 146.471 103.393 144.723ZM105.376 148.589C103.809 149.387 103.376 151.046 103.947 152.158C104.52 153.272 106.129 153.895 107.697 153.097C109.264 152.299 109.697 150.64 109.125 149.528C108.553 148.414 106.943 147.792 105.376 148.589Z" fill="black"/>
+<path d="M80.9932 16.4657C84.7795 14.5383 88.0611 14.6581 90.4901 16.1694C92.7623 17.5832 93.9479 20.0327 93.9861 22.0713L93.9858 22.077C94.0221 24.3215 93.0176 34.5244 99.392 50.2165L99.3911 50.2162C100.861 53.8117 102.545 57.3166 104.432 60.7135C104.718 61.2284 104.782 61.8371 104.609 62.3998C104.436 62.9626 104.041 63.4313 103.515 63.6986L103.43 63.7415L98.6215 66.1956C87.2318 72.02 74.7584 78.4804 63.3978 84.3624C63.3934 84.3647 63.3893 84.3675 63.3849 84.3698L62.3393 84.9006L62.3403 84.9009C53.2496 89.604 44.9219 93.9136 38.5021 97.1816C37.4417 97.7212 36.1426 97.3131 35.5847 96.2652C28.9587 83.8188 26.0951 75.1052 24.8236 68.6204C23.6753 62.7711 23.8345 58.6804 23.656 55.8834C23.3975 51.9129 24.449 45.0168 31.7652 41.5157L32.1446 41.3406C34.0311 40.5021 35.767 40.211 37.3463 40.3892C39.0384 40.5803 40.3738 41.2909 41.3757 42.136C43.2979 43.7573 44.0549 45.9217 44.1578 46.2257C44.542 47.362 43.9289 48.5941 42.7881 48.9768C41.6475 49.3594 40.4111 48.7484 40.0267 47.6123C39.9926 47.5113 39.5483 46.2838 38.5587 45.449C38.1045 45.0659 37.5557 44.7825 36.8557 44.7034C36.192 44.6285 35.2373 44.72 33.9204 45.3058L33.6527 45.43C28.6355 47.831 27.8022 52.4811 28.0062 55.6048L28.0062 55.608C28.1993 58.6345 28.0473 61.873 28.9142 66.7827L29.1017 67.7879C30.2109 73.445 32.6815 81.1961 38.4399 92.3321C44.5464 89.2119 52.1205 85.2959 60.3313 81.0481L60.3437 81.041L61.3876 80.5102L71.3464 75.3547C80.8064 70.4605 90.5846 65.415 99.5489 60.8428C98.0054 57.9148 96.6053 54.9136 95.3526 51.85L95.351 51.8452C88.6288 35.2969 89.6621 24.3023 89.6273 22.1473C89.6136 21.5357 89.1652 20.4649 88.1804 19.8521C87.3496 19.3352 85.745 18.923 82.9766 20.3323C76.7642 23.4948 77.0893 29.7343 77.1111 30.071C77.1883 31.2676 76.2769 32.3003 75.0756 32.3773C73.8744 32.4541 72.8381 31.546 72.7608 30.3496C72.7225 29.7557 72.2445 20.9191 80.9932 16.4657Z" fill="black"/>
+<path d="M64.046 24.2323C66.3007 23.195 68.3154 22.8257 70.1035 23.0274C71.9128 23.2316 73.3139 24.0004 74.3481 24.9357C76.3212 26.7201 76.9497 29.0941 77.0267 29.3939C77.325 30.5555 76.6211 31.7385 75.4549 32.0356C74.2889 32.3325 73.1021 31.6317 72.8037 30.4704C72.7767 30.3655 72.406 29.0449 71.4175 28.1508C70.9707 27.7467 70.3997 27.4305 69.6129 27.3416C68.8048 27.2504 67.598 27.381 65.8743 28.1741C62.4892 29.7322 61.2446 32.1387 60.7794 34.1624C60.5393 35.207 60.5072 36.1664 60.5372 36.8651C60.5521 37.2117 60.5819 37.486 60.6061 37.664C60.6181 37.7527 60.6284 37.8168 60.6348 37.8532C60.6363 37.8619 60.6368 37.8692 60.6378 37.8746L60.6391 37.8772L60.6381 37.8769L60.6407 37.8866C60.8501 38.9099 60.298 39.9375 59.3257 40.3312C58.3503 40.726 57.2311 40.3699 56.6661 39.485L56.6674 39.4875L56.6693 39.4897L56.6706 39.4922C56.6683 39.4887 56.6618 39.4793 56.6517 39.4645C56.6313 39.4347 56.5958 39.3834 56.5452 39.3147C56.4431 39.1765 56.283 38.9708 56.0698 38.73C55.6368 38.2409 55.0179 37.6449 54.2534 37.1589C52.8167 36.2456 50.8598 35.6761 48.2613 37.1459C45.5958 38.6573 44.5927 40.7891 44.2267 42.634C43.8821 44.3719 44.1186 45.8333 44.1782 46.1494C44.3979 47.0031 44.0817 47.9394 43.3124 48.4715C42.3236 49.1553 40.9651 48.9111 40.2786 47.9262C40.16 47.7561 40.0705 47.5777 40.0064 47.3997L39.9621 47.2628C39.9489 47.2168 39.9371 47.1704 39.927 47.1236C39.8493 46.7643 39.4077 44.5268 39.9501 41.792C40.5065 38.9873 42.1138 35.6361 46.1053 33.373L46.1068 33.3714C50.3254 30.9843 53.9794 31.8791 56.4796 33.4248C56.4959 33.3482 56.5119 33.2709 56.5297 33.1935C57.24 30.1032 59.2235 26.4518 64.046 24.2323ZM60.6394 37.8794L60.64 37.8822L60.6407 37.8866L60.6394 37.8794Z" fill="black"/>
+<path d="M28.7458 63.2961C31.1198 61.6352 34.9496 60.3118 41.0701 60.5024C44.2109 60.5981 46.8533 61.0833 49.1871 61.6128C51.5998 62.1601 53.4306 62.6848 55.3711 62.9956C57.2143 63.2909 58.9586 63.3485 60.8761 62.9442C62.8061 62.5371 65.0319 61.6366 67.7842 59.8607C70.6373 58.0198 73.1344 56.1504 75.52 54.4007C77.8728 52.6751 80.1552 51.0368 82.4464 49.7992C84.7598 48.5496 87.1805 47.652 89.843 47.4714C92.5231 47.2896 95.2862 47.8448 98.2676 49.256C99.3548 49.7706 99.8176 51.0655 99.3012 52.1484C98.7846 53.2312 97.4845 53.6923 96.3973 53.1779C93.9833 52.0353 91.9634 51.6793 90.1394 51.803C88.2977 51.9279 86.4924 52.5526 84.5244 53.6156C82.5343 54.6905 80.4791 56.1553 78.1047 57.8968C75.7632 59.6141 73.1432 61.5764 70.1546 63.5047C67.0651 65.4981 64.3462 66.6505 61.779 67.192C59.1996 67.7359 56.893 67.6372 54.6789 67.2826C52.5619 66.9434 50.3285 66.3247 48.2185 65.846C46.0296 65.3495 43.6896 64.9265 40.9373 64.8426L40.9357 64.8426C35.4978 64.673 32.6652 65.8596 31.2511 66.8489C29.8464 67.8317 29.6212 68.773 29.6921 68.5505C29.3278 69.6933 28.1028 70.3258 26.9555 69.963C25.8082 69.6001 25.1734 68.3791 25.5377 67.2363C25.6732 66.8116 26.3631 64.963 28.7458 63.2961Z" fill="black"/>
+<path d="M53.3714 86.4201C47.9201 76.2348 44.2237 65.2109 42.436 53.8066L53.3714 86.4201Z" fill="black"/>
+<path d="M40.2823 54.1414C40.0967 52.9568 40.9104 51.8466 42.0997 51.6617C43.289 51.4768 44.4036 52.2872 44.5893 53.4718C46.3394 64.636 49.958 75.4279 55.2946 85.3989C55.8608 86.4569 55.4588 87.7715 54.3966 88.3356C53.3344 88.8996 52.0139 88.4995 51.4476 87.4415C45.8816 77.0418 42.1077 65.7856 40.2823 54.1414Z" fill="black"/>
+<path d="M70.2166 77.906C64.7653 67.7205 61.069 56.6968 59.2811 45.2925L70.2166 77.906Z" fill="black"/>
+<path d="M57.1278 45.6273C56.9422 44.4427 57.7559 43.3325 58.9452 43.1476C60.1344 42.9627 61.249 43.7732 61.4347 44.9578C63.185 56.122 66.8035 66.9137 72.14 76.8848C72.7063 77.9428 72.3042 79.2574 71.2421 79.8215C70.1798 80.3855 68.8594 79.9855 68.2931 78.9274C62.7271 68.5276 58.9533 57.2716 57.1278 45.6273Z" fill="black"/>
+<path d="M61.794 82.1631C56.3428 71.9776 52.6464 60.9538 50.8585 49.5496L61.794 82.1631Z" fill="black"/>
+<path d="M48.7052 49.8843C48.5196 48.6998 49.3333 47.5896 50.5226 47.4046C51.7119 47.2197 52.8264 48.0302 53.0122 49.2148C54.7624 60.3789 58.381 71.1708 63.7175 81.1418C64.2837 82.1998 63.8816 83.5145 62.8195 84.0785C61.7573 84.6426 60.4368 84.2425 59.8705 83.1845C54.3047 72.7847 50.5307 61.5285 48.7052 49.8843Z" fill="black"/>
+<path d="M44.9485 90.6772C39.4972 80.4917 35.8009 69.4679 34.013 58.0637L44.9485 90.6772Z" fill="black"/>
+<path d="M31.8594 58.3984C31.6738 57.2138 32.4875 56.1037 33.6768 55.9187C34.866 55.7338 35.9806 56.5443 36.1663 57.7289C37.9166 68.8931 41.535 79.6849 46.8716 89.6559C47.4379 90.7139 47.0358 92.0286 45.9737 92.5926C44.9114 93.1567 43.591 92.7566 43.0247 91.6986C37.4586 81.2988 33.6849 70.0426 31.8594 58.3984Z" fill="black"/>
+<path d="M87.0626 69.3917C81.6084 59.2079 77.9119 48.1838 76.1266 36.7784L87.0626 69.3917Z" fill="black"/>
+<path d="M73.9732 37.1132C73.7878 35.9286 74.6013 34.8183 75.7906 34.6335C76.9798 34.4488 78.0945 35.2591 78.2801 36.4437C80.0278 47.6087 83.6466 58.4007 88.9858 68.3698C89.5523 69.4276 89.1502 70.7427 88.0881 71.3071C87.0261 71.8712 85.706 71.4714 85.1395 70.4136C79.5703 60.0152 75.7962 48.7588 73.9732 37.1132Z" fill="black"/>
+<path d="M78.6397 73.6487C73.1855 63.4649 69.4889 52.4409 67.7037 41.0355L78.6397 73.6487Z" fill="black"/>
+<path d="M65.55 41.3696C65.3648 40.185 66.179 39.0749 67.3683 38.8902C68.5576 38.7057 69.6722 39.5167 69.8576 40.7013C71.6052 51.8662 75.2237 62.6578 80.5629 72.6268C81.1295 73.6847 80.7274 74.9998 79.6653 75.5641C78.6032 76.1282 77.2832 75.7284 76.7166 74.6707C71.1474 64.2722 67.3729 53.0153 65.55 41.3696Z" fill="black"/>
+<path d="M94.8368 65.4622C89.3836 55.2775 85.6864 44.2536 83.901 32.8489L94.8368 65.4622Z" fill="black"/>
+<path d="M81.7474 33.1836C81.562 31.9991 82.3756 30.8888 83.5648 30.7039C84.7541 30.5192 85.8688 31.3296 86.0544 32.5141C87.8021 43.6783 91.4217 54.4701 96.76 64.4402C97.3264 65.4981 96.9244 66.8132 95.8624 67.3775C94.8003 67.9417 93.4803 67.5418 92.9137 66.4841C87.3457 56.085 83.5704 44.8287 81.7474 33.1836Z" fill="black"/>
+<path d="M30.5294 22.4954C34.4593 20.4949 39.2743 22.0457 41.2846 25.959C43.2948 29.873 41.7383 34.6687 37.8078 36.6697C33.8779 38.6704 29.0627 37.1197 27.0527 33.2061C25.0422 29.2919 26.5991 24.4965 30.5294 22.4954Z" fill="black"/>
+<path d="M42.183 13.3593C44.3264 12.2682 46.9524 13.1141 48.0489 15.2485C49.1454 17.3834 48.2962 19.9996 46.1522 21.0912C44.0088 22.1823 41.3832 21.3365 40.2866 19.2026C39.1902 17.0677 40.0395 14.451 42.183 13.3593Z" fill="black"/>
+</svg></span></div></div>
+  <div class="kin-line from-right"><div class="kin-inner"><span class="kin-word">Visione</span><span class="kin-sticker"><svg width="230" height="138" viewBox="0 0 230 138" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M225.814 74.2012C229.612 75.6733 231.185 80.0082 229.017 83.4646C218.217 100.684 182.582 145.708 109.35 136.86C32.9237 124.701 7.44255 74.567 0.400255 55.4286C-1.06257 51.4532 1.64913 47.4885 5.85259 47.0559C23.666 45.2228 69.7705 41.7399 120.331 48.0255C170.554 54.2691 210.424 68.2359 225.814 74.2012Z" fill="black"/>
+<path d="M227.717 75.3635C230.992 78.6154 230.052 83.8746 225.873 85.8227C207.529 94.3737 160.164 113.178 109.582 106.89C58.9391 100.594 18.2278 70.7218 2.86291 57.9758C-0.64249 55.0679 -0.277011 49.8222 3.62069 47.4695C21.4729 36.6936 69.3721 11.6917 120.564 18.0557C171.692 24.4118 212.696 60.4475 227.717 75.3635Z" fill="#5392FF"/>
+<path d="M120.564 18.0557C171.692 24.4118 212.696 60.4475 227.717 75.3635C230.992 78.6154 230.052 83.8746 225.873 85.8227L224.07 86.654C204.567 95.5251 158.583 112.982 109.582 106.89L110.473 99.6873C158.112 105.61 203.161 88.2741 221.8 79.7107C206.399 64.5947 167.415 31.1935 119.674 25.2585C71.904 19.3199 26.6019 42.2261 8.3447 53.0959C23.9811 65.9159 62.8095 93.7619 110.473 99.6873L109.582 106.89C58.9391 100.594 18.2278 70.7218 2.86291 57.9758C-0.64249 55.0679 -0.277011 49.8222 3.62069 47.4695C21.4729 36.6936 69.3721 11.6917 120.564 18.0557Z" fill="black"/>
+<path d="M159.101 62.473C159.101 87.1917 139.119 107.23 114.47 107.23C89.8206 107.23 69.8383 87.1917 69.8383 62.473C69.8383 37.7542 89.8206 17.7157 114.47 17.7157C139.119 17.7157 159.101 37.7542 159.101 62.473Z" fill="#5392FF"/>
+<path d="M151.864 62.473C151.864 41.7627 135.122 24.9737 114.47 24.9737C93.8178 24.9737 77.0759 41.7627 77.0759 62.473C77.0759 83.1832 93.8178 99.9723 114.47 99.9723V107.23C89.8206 107.23 69.8383 87.1917 69.8383 62.473C69.8383 37.7542 89.8206 17.7157 114.47 17.7157C139.119 17.7157 159.101 37.7542 159.101 62.473C159.101 87.1917 139.119 107.23 114.47 107.23V99.9723C135.122 99.9723 151.864 83.1832 151.864 62.473Z" fill="black"/>
+<path d="M147.039 62.473C147.039 80.511 132.457 95.1336 114.47 95.1336C96.4826 95.1336 81.9009 80.511 81.9009 62.473C81.9009 44.435 96.4826 29.8123 114.47 29.8123C132.457 29.8123 147.039 44.435 147.039 62.473Z" fill="white"/>
+<path d="M136.183 62.473C136.183 74.4983 126.461 84.2467 114.47 84.2467C102.478 84.2467 92.7573 74.4983 92.7573 62.473C92.7573 50.4476 102.478 40.6992 114.47 40.6992C126.461 40.6992 136.183 50.4476 136.183 62.473Z" fill="black"/>
+<path d="M62.3217 41.5579C62.2963 41.5719 62.2721 41.5879 62.2467 41.6019L62.3969 41.5189C88.8381 27.0441 103.584 53.874 103.584 53.874C103.584 53.874 88.8439 27.0409 115.172 12.3601L115.322 12.2771C115.297 12.2911 115.27 12.3031 115.245 12.3171C115.27 12.3031 115.295 12.2871 115.32 12.2731L115.17 12.3561C88.7286 26.8309 73.9847 0 73.9847 0C73.9847 0 88.7247 26.8331 62.3967 41.5139L62.2465 41.5969C62.271 41.5859 62.2963 41.5719 62.3217 41.5579Z" fill="#FFDC2F"/>
+<path d="M103.584 53.874C103.584 53.874 88.8381 27.0441 62.3969 41.5189L62.2467 41.6019C62.2721 41.5879 62.2963 41.5719 62.3217 41.5579C62.2963 41.5719 62.271 41.5859 62.2465 41.5969L62.3967 41.5139C88.6632 26.8674 74.0531 0.124765 73.9847 0C74.0534 0.12463 88.7906 26.7966 115.17 12.3561L115.32 12.2731C115.295 12.2871 115.27 12.3031 115.245 12.3171C115.27 12.3031 115.297 12.2911 115.322 12.2771L115.172 12.3601C88.8439 27.0409 103.584 53.874 103.584 53.874ZM95.9707 40.0168C95.9384 39.6123 95.9087 39.2031 95.8896 38.7897C95.6708 34.0446 96.3616 28.6585 99.0281 23.3957C99.5668 22.3323 100.184 21.2846 100.88 20.2549C99.6395 20.2952 98.4266 20.2562 97.242 20.1448C91.3809 19.5933 86.4719 17.3014 82.5889 14.5808C82.2511 14.3441 81.9222 14.1016 81.599 13.8586C81.6312 14.2625 81.6598 14.6708 81.6789 15.0836C81.8977 19.8287 81.2069 25.2146 78.5404 30.4776C78.0015 31.5413 77.3863 32.5904 76.6896 33.6204C77.9292 33.5803 79.1417 33.6177 80.3255 33.7291C86.1865 34.2804 91.0954 36.5726 94.9786 39.293C95.3171 39.5302 95.6467 39.7732 95.9707 40.0168Z" fill="black"/>
+<path d="M140.422 53.5056C140.409 53.4954 140.395 53.4862 140.382 53.4759L140.46 53.5367C154.117 64.2624 143.327 78.1949 143.327 78.1949C143.327 78.1949 154.12 64.2648 167.86 74.8836L167.938 74.9444C167.925 74.9341 167.913 74.9229 167.899 74.9126C167.913 74.9229 167.926 74.9321 167.94 74.9424L167.862 74.8816C154.205 64.1558 164.996 50.2242 164.996 50.2242C164.996 50.2242 154.202 64.1542 140.463 53.5354L140.385 53.4746C140.396 53.4851 140.409 53.4954 140.422 53.5056Z" fill="#FFDC2F"/>
+<path d="M143.327 78.1949C143.327 78.1949 154.117 64.2624 140.46 53.5367L140.382 53.4759C140.395 53.4862 140.409 53.4954 140.422 53.5056C140.409 53.4954 140.396 53.4851 140.385 53.4746L140.463 53.5354C154.202 64.1542 164.996 50.2242 164.996 50.2242C164.996 50.2242 154.205 64.1558 167.862 74.8816L167.94 74.9424C167.926 74.9321 167.913 74.9229 167.899 74.9126C167.913 74.9229 167.925 74.9341 167.938 74.9444L167.86 74.8836C154.12 64.2648 143.327 78.1949 143.327 78.1949ZM149.385 70.382C151.876 69.1662 154.931 68.2869 158.383 68.5065C158.881 68.5383 159.384 68.5966 159.892 68.6752C159.69 68.2012 159.511 67.7259 159.357 67.249C158.292 63.9491 158.385 60.7642 158.944 58.043C158.945 58.0402 158.946 58.0371 158.946 58.0343C158.944 58.0357 158.94 58.0366 158.938 58.038C156.446 59.2538 153.391 60.1314 149.939 59.9118C149.441 59.88 148.938 59.8243 148.43 59.7457C148.631 60.219 148.811 60.6932 148.965 61.1693C150.031 64.4694 149.936 67.6549 149.377 70.3762C149.377 70.3802 149.376 70.3843 149.376 70.3882C149.379 70.3866 149.382 70.3836 149.385 70.382Z" fill="black"/>
+</svg></span></div></div>
+  <div class="kin-line from-left"><div class="kin-inner"><span class="kin-word">Identità</span><span class="kin-sticker"><svg width="218" height="135" viewBox="0 0 218 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M157.146 14.1095C158.268 14.1033 159.39 14.1728 160.506 14.3165C160.559 14.3234 160.613 14.3302 160.666 14.3374C160.865 14.3643 161.064 14.3927 161.262 14.4244C161.477 14.4557 161.691 14.491 161.904 14.5279C162.434 14.6196 162.961 14.7277 163.483 14.8533C163.971 14.9707 164.455 15.1026 164.935 15.2491C165.894 15.5421 166.834 15.8928 167.75 16.2991C168.208 16.5023 168.66 16.7199 169.106 16.9506C170.219 17.5271 171.291 18.1886 172.312 18.9314C175.579 21.3087 178.227 24.4486 180.032 28.082C186.113 30.909 191.665 34.7053 196.488 39.2987C196.741 39.5403 196.993 39.7843 197.243 40.0303C197.742 40.5225 198.234 41.0231 198.717 41.5326C198.958 41.7875 199.198 42.0443 199.435 42.3034C201.57 44.6345 203.532 47.1372 205.3 49.7916C211.53 59.1087 215.695 56.2538 217.189 69.1272C217.99 76.0367 217.962 84.2803 217.569 92.2069C218.028 108.813 214.626 122.1 214.457 122.747C214.363 123.115 214.255 123.479 214.137 123.838C214.097 123.957 214.056 124.076 214.014 124.194C213.93 124.431 213.84 124.666 213.745 124.898C213.65 125.13 213.55 125.36 213.445 125.586C213.393 125.7 213.339 125.813 213.284 125.926C213.228 126.038 213.172 126.149 213.114 126.26C212.884 126.702 212.633 127.134 212.364 127.552C212.23 127.762 212.09 127.968 211.946 128.171C211.658 128.576 211.352 128.969 211.029 129.347C210.705 129.725 210.363 130.089 210.005 130.436C209.736 130.697 209.459 130.948 209.172 131.19C208.98 131.352 208.785 131.509 208.586 131.662C208.287 131.891 207.98 132.11 207.665 132.319C207.139 132.668 206.596 132.984 206.039 133.266C205.928 133.322 205.816 133.377 205.704 133.431C205.479 133.539 205.251 133.64 205.022 133.737C204.793 133.833 204.562 133.925 204.329 134.011C204.096 134.096 203.861 134.177 203.625 134.252C203.271 134.364 202.913 134.464 202.553 134.551C202.072 134.667 201.586 134.761 201.096 134.833C200.361 134.94 199.619 134.995 198.873 135C198.749 135 198.625 135 198.5 134.998C197.878 134.987 197.255 134.939 196.634 134.855C196.51 134.838 196.386 134.82 196.262 134.8L104.664 120.483C84.6686 117.358 74.3923 115.729 72.3314 115.407L72.2853 115.4L71.2026 115.23L65.1098 114.201C62.5591 113.768 59.5136 113.247 56.3627 112.706C54.3272 112.357 52.2477 112 50.2299 111.649C48.7124 111.386 47.23 111.125 45.8268 110.878C45.4187 110.806 45.0175 110.734 44.624 110.665C43.5634 110.477 42.5596 110.297 41.6341 110.13C41.2503 110.06 40.8798 109.994 40.5244 109.929C40.2568 109.88 39.9977 109.832 39.7478 109.786C38.9885 109.646 38.3131 109.521 37.7415 109.41C37.0527 109.277 36.3221 109.13 35.5561 108.967C35.5031 108.955 35.4502 108.943 35.3969 108.932C35.0632 108.86 34.723 108.785 34.3768 108.707C34.3247 108.695 34.2726 108.682 34.2203 108.67C33.8757 108.591 33.5253 108.51 33.1697 108.424C33.0689 108.399 32.9678 108.374 32.8662 108.349C32.5571 108.273 32.2441 108.195 31.9278 108.113C31.7993 108.08 31.6705 108.045 31.5408 108.011C31.2366 107.93 30.929 107.849 30.619 107.763C30.2954 107.673 29.9689 107.58 29.6397 107.483C29.299 107.384 28.9552 107.282 28.6092 107.175C28.5417 107.154 28.4743 107.132 28.4066 107.111C28.224 107.054 28.0407 106.996 27.8569 106.937C27.8311 106.929 27.8054 106.92 27.7795 106.912C27.6211 106.861 27.4623 106.808 27.303 106.755C27.1908 106.718 27.0781 106.681 26.9655 106.643C26.8434 106.602 26.7211 106.56 26.5985 106.518C26.5074 106.486 26.416 106.455 26.3246 106.423C26.1443 106.36 25.9639 106.295 25.7828 106.23C25.7506 106.218 25.7185 106.207 25.6863 106.195C25.5017 106.128 25.3167 106.061 25.1314 105.992C25.0622 105.966 24.9929 105.939 24.9236 105.913C24.7877 105.862 24.6519 105.809 24.5157 105.757C24.4055 105.714 24.2948 105.672 24.1844 105.629C24.0629 105.581 23.9416 105.532 23.82 105.483C23.7149 105.441 23.6095 105.399 23.5043 105.356C23.3463 105.292 23.1885 105.226 23.0303 105.16C22.9562 105.129 22.8818 105.098 22.8077 105.067C22.6755 105.011 22.5434 104.954 22.4111 104.896C22.2954 104.846 22.179 104.797 22.0633 104.746C21.9597 104.7 21.8564 104.653 21.7528 104.607C21.6163 104.545 21.4796 104.484 21.3432 104.421C21.2689 104.387 21.1948 104.352 21.1205 104.318C20.9594 104.243 20.798 104.168 20.637 104.091C20.5373 104.043 20.4383 103.994 20.3387 103.945C20.2133 103.885 20.0875 103.824 19.9622 103.762C19.1807 103.374 18.4023 102.961 17.6297 102.523C17.3514 102.365 17.0739 102.204 16.7975 102.039L16.4496 101.832C16.2573 101.715 16.0664 101.598 15.8774 101.478C15.6883 101.359 15.5014 101.238 15.3156 101.117C14.5717 100.63 13.8531 100.127 13.1605 99.6063C12.9874 99.4762 12.8156 99.3454 12.6457 99.2131C12.306 98.9487 11.9732 98.6795 11.6465 98.4067C11.483 98.2703 11.3213 98.1328 11.1612 97.9944C10.8409 97.7175 10.5265 97.4372 10.2193 97.1523C9.45151 96.4402 8.72474 95.7035 8.03997 94.9436C7.766 94.6396 7.49952 94.3311 7.23901 94.0198C6.71804 93.3971 6.22372 92.7603 5.75711 92.1094C5.52381 91.784 5.29747 91.4551 5.0779 91.1229C4.63894 90.4589 4.2274 89.7816 3.84385 89.0917C3.65196 88.7465 3.46689 88.3983 3.28901 88.0469C3.19999 87.8711 3.11273 87.6945 3.02724 87.5172C2.8565 87.163 2.69336 86.8055 2.53675 86.4454C2.38009 86.0852 2.23043 85.7222 2.088 85.3563C1.8032 84.6246 1.54658 83.8818 1.31922 83.1284C1.14867 82.5633 0.994431 81.9922 0.856564 81.4156C0.764662 81.0312 0.679884 80.6444 0.602623 80.2551C0.563947 80.0603 0.527165 79.8648 0.492176 79.6688C0.317424 78.6897 0.18887 77.6961 0.106916 76.6893C0.0577461 76.0853 0.0257332 75.4765 0.0103831 74.8634C-0.0100855 74.046 -0.000322799 73.2208 0.0399516 72.3885C0.0802498 71.5559 0.150323 70.7161 0.252149 69.8701C0.303043 69.4472 0.362287 69.0225 0.42869 68.5965C0.547081 67.8372 0.682143 67.1003 0.832213 66.3852C0.866527 66.2217 0.901556 66.0593 0.937442 65.8981C0.984922 65.6847 1.03338 65.4733 1.08355 65.2639C1.14768 64.9962 1.2143 64.7318 1.2827 64.4705C1.30257 64.3946 1.32248 64.3189 1.3427 64.2435C1.41439 63.9763 1.48847 63.7124 1.56447 63.4519C1.58773 63.3721 1.61125 63.2927 1.63491 63.2135C1.65326 63.1521 1.67198 63.091 1.69057 63.03C1.71886 62.9371 1.74697 62.8445 1.7758 62.7525C1.80426 62.6616 1.83291 62.5711 1.86189 62.481C1.88663 62.4042 1.91157 62.3276 1.93668 62.2514C1.95856 62.1849 1.98149 62.119 2.00365 62.053C2.03673 61.9545 2.06997 61.8565 2.10366 61.759C2.12506 61.6971 2.14636 61.6353 2.16801 61.5737C2.19935 61.4847 2.2301 61.3957 2.26194 61.3075C2.29764 61.2086 2.33432 61.1105 2.37064 61.0126C2.39517 60.9466 2.41977 60.8807 2.44457 60.8152C2.4691 60.7503 2.49368 60.6856 2.51849 60.6212C2.53823 60.5699 2.55858 60.519 2.57849 60.4681C2.67929 60.2101 2.78136 59.9556 2.88635 59.7051C2.90421 59.6626 2.92317 59.6205 2.94114 59.5781C3.04699 59.3286 3.15398 59.0825 3.26379 58.8405C3.27554 58.8145 3.28765 58.7888 3.29944 58.763C3.5024 58.3188 3.71385 57.8881 3.92908 57.4686C4.00029 57.3298 4.07056 57.1915 4.14301 57.0554C4.20723 56.9347 4.27267 56.8156 4.33782 56.697C4.41131 56.5632 4.48494 56.4306 4.55958 56.2994C4.62897 56.1775 4.6997 56.0572 4.77004 55.9375C4.84451 55.8108 4.91893 55.6851 4.99441 55.5609C5.06304 55.4479 5.13196 55.336 5.20139 55.2251C5.27806 55.1027 5.35512 54.9814 5.43272 54.8615C5.50807 54.745 5.58352 54.6294 5.6597 54.5152C5.73585 54.4011 5.81323 54.2887 5.89016 54.1768C5.9648 54.0683 6.0392 53.9605 6.11454 53.8541C6.19092 53.7462 6.26793 53.6397 6.345 53.534C6.42617 53.4226 6.50749 53.3124 6.58937 53.2034C6.66029 53.109 6.73189 53.0159 6.80331 52.9233C6.88969 52.8113 6.97628 52.7005 7.06334 52.591C7.14048 52.494 7.2179 52.3981 7.29554 52.303C7.37084 52.2109 7.44592 52.1193 7.52165 52.029C7.61231 51.9209 7.70351 51.8144 7.79472 51.7089C7.86874 51.6233 7.94214 51.5379 8.01649 51.454C8.10522 51.3539 8.1952 51.2559 8.28434 51.1582C8.36219 51.0729 8.43929 50.9877 8.51741 50.9042C8.6042 50.8115 8.69209 50.7207 8.77918 50.6302C8.86135 50.5448 8.94291 50.4597 9.02529 50.3762C9.09939 50.3011 9.17369 50.227 9.24793 50.1535C9.33039 50.0718 9.41231 49.9905 9.49491 49.9108C9.58068 49.828 9.66733 49.7471 9.7532 49.6663C9.83614 49.5883 9.91806 49.5102 10.0011 49.4341C10.0821 49.3597 10.1643 49.2874 10.2454 49.2149C10.3346 49.1351 10.4233 49.0559 10.5124 48.9782C10.6257 48.8795 10.7385 48.7821 10.8516 48.6868C10.8888 48.6554 10.9257 48.6239 10.9629 48.5929C11.0834 48.4924 11.2045 48.3947 11.3247 48.298C11.3784 48.2548 11.4311 48.2108 11.4847 48.1683C11.5824 48.0909 11.6813 48.0163 11.7786 47.9413C12.5046 47.3821 13.2181 46.8881 13.9076 46.4564C14.8995 45.8342 15.8976 45.2976 16.8931 44.8357C17.3199 44.6377 17.7463 44.4536 18.1715 44.2824C18.8802 43.9972 19.5859 43.7482 20.2857 43.5317C20.5656 43.4451 20.8445 43.3637 21.1223 43.2873C22.3726 42.9432 23.5996 42.6995 24.7862 42.5357C25.0497 42.4993 25.3113 42.467 25.5706 42.4382C26.0895 42.3807 26.5996 42.3376 27.0995 42.3077C31.0982 42.0685 34.4374 42.6555 36.3344 43.115L77.9773 49.6237C78.2202 49.6617 78.4547 49.6988 78.6921 49.7359L83.3213 50.4597C83.4909 50.2083 83.6626 49.9579 83.8353 49.709C84.008 49.4601 84.1821 49.2124 84.358 48.9661C84.71 48.4729 85.0684 47.9849 85.4329 47.502C85.9793 46.778 86.54 46.0659 87.1139 45.3655C87.4965 44.8986 87.8848 44.4368 88.2793 43.9806C88.4766 43.7524 88.6756 43.5258 88.8759 43.3003C89.2763 42.8495 89.6823 42.4039 90.0943 41.9641C94.2141 37.5668 98.9062 33.7292 104.055 30.5622C105.39 29.746 106.75 28.9777 108.135 28.2578C108.828 27.8979 109.527 27.5505 110.232 27.2147C113.406 25.7035 116.705 24.4361 120.123 23.4158C120.882 23.1891 121.648 22.9753 122.419 22.773C122.804 22.6718 123.191 22.5731 123.58 22.4781C124.357 22.2879 125.139 22.1105 125.928 21.9448C130.657 20.9507 135.589 20.3968 140.708 20.2885C141.409 19.6838 142.14 19.119 142.898 18.5965C143.278 18.3351 143.664 18.0842 144.056 17.844C145.036 17.244 146.055 16.7114 147.107 16.2495C148.158 15.7875 149.242 15.3958 150.35 15.0794C152.347 14.5101 154.398 14.1901 156.459 14.1225C156.688 14.115 156.917 14.1107 157.146 14.1095Z" fill="black"/>
+<path d="M217.079 69.1382C215.586 56.2641 211.671 44.9993 205.441 35.6816C199.155 26.2438 190.415 18.7337 180.174 13.9726C178.369 10.339 175.721 7.19926 172.454 4.82196C169.186 2.44425 165.394 0.898447 161.404 0.315535C157.765 -0.265584 154.041 -0.0420934 150.493 0.970046C146.944 1.9825 143.654 3.75957 140.85 6.17866C127.2 6.46748 114.872 9.92387 104.196 16.4524C95.9583 21.5196 88.8895 28.304 83.4631 36.3499L78.8335 35.6262C78.5319 35.579 78.2348 35.5326 77.9195 35.4833L36.4758 29.0056C32.6821 28.0866 23.12 26.6582 14.0496 32.3471C8.9805 35.5214 2.52521 41.9447 0.569824 54.4877C-1.55528 68.1188 4.28583 80.2324 16.5915 87.7228C24.0707 92.2725 32.3375 94.2307 37.8833 95.3003C44.8267 96.6455 66.9823 100.386 71.3436 101.121L71.527 101.149L72.1157 101.241L72.4265 101.29L72.4729 101.297C74.5337 101.619 84.8097 103.249 104.805 106.374L196.403 120.691C200.375 121.324 204.441 120.439 207.806 118.21C211.172 115.98 213.594 112.567 214.597 108.638C214.795 107.884 219.459 89.6778 217.079 69.1382Z" fill="#E42E31"/>
+<path d="M161.404 0.315535C165.394 0.898447 169.186 2.44425 172.454 4.82196C175.721 7.19926 178.369 10.339 180.174 13.9726C190.415 18.7337 199.155 26.2438 205.441 35.6816C211.671 44.9993 215.586 56.2641 217.079 69.1382C219.459 89.6739 216.498 111.571 216.299 112.331C215.295 116.26 211.172 115.98 207.806 118.21C204.441 120.439 200.375 121.324 196.403 120.691L104.805 106.374C84.8097 103.249 74.5337 101.619 72.4729 101.297L73.2974 96.016C75.1692 96.3085 85.8389 98.0002 105.629 101.093L197.244 115.413C199.889 115.834 202.603 115.247 204.855 113.755C207.111 112.26 208.744 109.965 209.421 107.314L209.424 107.298L209.429 107.282C209.57 106.744 214.036 89.3044 211.771 69.7547L211.633 68.6192C210.129 56.9393 206.511 46.8954 201 38.6528L200.994 38.6449C195.25 30.0212 187.268 23.1643 177.922 18.8192L176.223 18.0299L175.388 16.3507C173.964 13.4843 171.879 11.0123 169.311 9.14374C166.743 7.27497 163.764 6.06161 160.631 5.60404L160.597 5.59953L160.562 5.59316C157.873 5.16385 155.125 5.29225 152.484 5.96792L151.958 6.11017C149.158 6.9091 146.558 8.31246 144.339 10.2264L142.884 11.4817L140.962 11.5221C128.17 11.7929 116.78 15.0215 106.983 21.0128L106.982 21.0118C99.4007 25.6776 92.8922 31.9264 87.8928 39.339L85.9929 42.1546L35.4329 34.2522L35.2183 34.2002C31.9708 33.4135 24.1552 32.3178 16.8884 36.8752L16.8846 36.8773C12.9488 39.3419 7.53482 44.4984 5.84915 55.3112C4.07646 66.6819 8.80218 76.7239 19.3676 83.1558C26.0094 87.1961 33.5087 89.0139 38.8945 90.0526L38.8996 90.0534C45.7292 91.3766 67.6249 95.0746 72.1683 95.8396L72.3514 95.8682L71.527 101.149L71.3436 101.121L65.2515 100.091C56.8548 98.666 43.0908 96.3092 37.8833 95.3003C32.5108 94.2641 24.5847 92.3941 17.295 88.142L16.5915 87.7228C4.28583 80.2324 -1.55528 68.1188 0.569824 54.4877C2.46419 42.3369 8.58168 35.929 13.5707 32.6545L14.0496 32.3471C23.12 26.6582 32.6821 28.0866 36.4758 29.0056L83.4631 36.3499C88.8895 28.304 95.9583 21.5196 104.196 16.4524C114.872 9.92387 127.2 6.46748 140.85 6.17866C143.654 3.75957 146.944 1.9825 150.493 0.970046C154.041 -0.0420934 157.765 -0.265584 161.404 0.315535ZM73.2974 96.016L72.4729 101.297L72.4265 101.29L73.251 96.0088L73.2974 96.016ZM73.251 96.0088L72.4265 101.29L72.1157 101.241L72.9399 95.9602L73.251 96.0088ZM72.9399 95.9602L72.1157 101.241L71.527 101.149L72.3514 95.8682L72.9399 95.9602Z" fill="black"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M147.053 20.6868C148.932 16.1774 154.15 13.7977 159.193 14.5861L159.733 14.6827C164.8 15.7064 168.916 19.8369 168.926 24.8737C193.273 33.5745 201.465 53.7828 203.526 71.5455C204.585 80.6741 204.053 89.2648 203.265 95.5516C202.87 98.7009 202.409 101.289 202.045 103.097C201.863 104.001 201.704 104.712 201.59 105.202C201.533 105.446 201.487 105.637 201.454 105.768C201.438 105.833 201.425 105.884 201.416 105.92C201.412 105.938 201.407 105.953 201.405 105.963C201.404 105.968 201.403 105.973 201.402 105.976C201.402 105.977 201.401 105.979 201.4 105.98L198.815 105.307L201.4 105.982C201.054 107.309 199.758 108.16 198.403 107.948L139.81 98.7894C109.6 94.0675 78.2889 89.173 74.6056 88.5975C74.4301 88.57 74.2611 88.5257 74.1003 88.467C73.9077 88.4772 73.7106 88.4691 73.5124 88.4357C68.523 87.5946 47.051 83.965 40.3575 82.6717C36.5765 81.9408 29.4096 80.4068 23.4808 76.7997C20.4895 74.9798 17.677 72.5532 15.8052 69.3037C13.9652 66.1091 13.1285 62.2793 13.7406 57.7921L13.8041 57.3554C14.5041 52.8644 16.0311 49.5538 18.1167 47.1983C20.2101 44.8345 22.7138 43.6063 25.0627 43.0279C27.3821 42.457 29.558 42.5157 31.1182 42.6991C31.9062 42.7918 32.5611 42.9188 33.0288 43.0262C33.2631 43.08 33.453 43.1292 33.5906 43.1671C33.5979 43.1691 33.6054 43.171 33.6124 43.1732L75.7466 49.7593C76.0031 49.7634 76.2553 49.8018 76.4971 49.8716L76.4988 49.8681C76.5158 49.8729 76.5326 49.879 76.5493 49.8846L86.8878 51.5009C88.0868 51.6883 89.2585 51.9031 90.4021 52.1446C90.5283 51.8626 90.6727 51.5489 90.8361 51.2077C91.592 49.63 92.7579 47.4447 94.4182 44.9618C97.7359 40.0003 103.06 33.7998 111.077 28.8831L111.082 28.8814C119.778 23.5687 131.519 19.8248 147.053 20.6868ZM176.449 34.3358C183.675 43.5041 186.907 55.1059 188.193 66.0607C189.847 80.1485 188.348 93.7683 187.615 100.85L196.757 102.28C196.772 102.202 196.791 102.122 196.807 102.041C197.149 100.343 197.587 97.887 197.964 94.887C198.718 88.8733 199.214 80.7359 198.219 72.1622C196.597 58.1832 191.085 43.3306 176.449 34.3358ZM155.018 26.9006C150.831 40.7102 147.856 57.4121 145.905 70.9809C144.881 78.0992 144.144 84.3231 143.663 88.7654C143.427 90.9385 143.253 92.6851 143.137 93.8996L182.328 100.024C183.072 92.8014 184.448 79.9834 182.886 66.6844C181.089 51.3749 175.483 36.2007 161.263 28.2646C161.157 28.2055 161.057 28.1388 160.962 28.068C159.133 27.622 157.206 27.241 155.185 26.925C155.13 26.9163 155.074 26.909 155.018 26.9006ZM148.848 26.1681C139.687 25.416 131.994 26.3543 125.557 28.2673C126.997 29.252 128.062 30.7765 128.462 32.8778C128.939 35.384 128.26 37.7933 127.248 39.8232C127.109 40.1016 126.96 40.3766 126.806 40.6487C128.121 40.3118 129.46 40.0842 130.754 40.0476C133.269 39.9766 136.085 40.6363 137.906 43.1523L138.073 43.3916C139.735 45.8769 139.442 48.5253 138.375 50.6962C137.343 52.7957 135.53 54.6398 133.797 56.0949C133.023 56.7452 132.217 57.3537 131.43 57.9113C131.937 58.2365 132.431 58.6316 132.881 59.1127C134.023 60.334 134.743 61.9582 134.824 63.9537C134.94 66.8178 132.915 68.7532 131.19 69.8961C129.363 71.106 127.041 72.0015 124.911 72.6572C123.147 73.2002 121.392 73.6119 119.94 73.9125C120.255 74.6297 120.544 75.3588 120.805 76.0986L121.223 77.2791C122.146 79.9462 122.723 82.0315 123.818 84.1053L123.821 84.1114C124.835 86.0429 126.234 87.7579 128.68 89.2325C130.76 90.486 133.68 91.6131 137.908 92.4773C138.02 91.3385 138.166 89.8923 138.35 88.1895C138.836 83.6995 139.581 77.4122 140.616 70.2197C142.536 56.8618 145.472 40.2643 149.639 26.2369C149.374 26.2124 149.11 26.1882 148.848 26.1664V26.1681ZM45.0171 50.3657C46.3701 52.5527 47.2238 54.995 47.9305 57.3624C49.7987 63.6213 50.8728 69.7247 55.7357 74.7546L56.2201 75.2391C61.067 79.9502 66.7211 81.8171 74.4143 83.144C74.5935 83.1749 74.7658 83.2234 74.9291 83.2867C75.0937 83.2814 75.2614 83.2908 75.43 83.3171C78.3471 83.7729 98.5904 86.9371 121.892 90.5792C121.079 89.7089 120.396 88.794 119.808 87.8476C119.423 87.8015 118.928 87.7418 118.335 87.6693C116.782 87.4796 114.552 87.2018 111.838 86.8481C106.41 86.1408 99.041 85.1298 91.2814 83.9165C85.0408 82.941 76.9537 81.9005 70.1068 79.4373C63.265 76.9758 56.8526 72.8044 55.0382 65.0716C53.346 57.8884 51.7273 54.3044 50.6299 52.5761C50.1204 51.7737 49.7659 51.4367 49.6185 51.3174C49.3484 51.2397 49.0996 51.119 48.8749 50.9685L45.0171 50.3657ZM56.4618 52.1542C57.6693 54.7202 58.9639 58.4352 60.2388 63.8476L60.2397 63.8502C61.4292 68.9204 65.6695 72.1603 71.9157 74.4075C78.1572 76.6528 85.596 77.6186 92.1058 78.6361C99.8071 79.8403 107.13 80.845 112.528 81.5486C114.327 81.7831 115.913 81.9824 117.226 82.1462C116.924 81.2843 116.642 80.4317 116.368 79.6165C115.992 79.5675 115.509 79.5049 114.934 79.4295C113.456 79.2353 111.373 78.9585 108.952 78.6292C104.112 77.9709 97.9068 77.1004 92.4771 76.2517C88.1556 75.5761 82.4061 74.8376 77.5294 73.0843C72.6575 71.3327 67.8473 68.278 66.483 62.474C65.3115 57.4861 64.2058 55.0806 63.5087 53.9836C63.3051 53.6634 63.1538 53.4809 63.0652 53.386C62.8673 53.3125 62.6829 53.2144 62.5121 53.0998L56.4618 52.1542ZM69.5511 54.2002C70.2551 55.9493 70.9772 58.2398 71.6844 61.2509C72.423 64.3924 75.0599 66.516 79.3366 68.0536C83.6086 69.5895 88.711 70.2535 93.3024 70.9713C98.68 71.8119 104.844 72.6774 109.671 73.334C111.287 73.5537 112.752 73.749 113.985 73.9125C113.87 73.7053 113.754 73.4989 113.634 73.2949C113.224 72.609 112.789 71.9385 112.329 71.2854C111.922 71.228 111.347 71.1468 110.643 71.047C109.186 70.8406 107.178 70.5552 104.972 70.2388C100.567 69.6068 95.3531 68.8485 92.1762 68.352C89.7061 67.9658 86.2108 67.5178 83.2352 66.4478C80.2641 65.3793 77.0011 63.3999 76.0762 59.4528L76.0771 59.4519C75.467 56.8649 74.9059 55.5757 74.5691 54.9849L69.5511 54.2002ZM122.174 32.482C121.481 32.1999 120.394 32.113 118.999 32.2828C117.657 32.4462 116.304 32.8116 115.255 33.1518C114.739 33.3193 114.313 33.4746 114.022 33.5868C113.877 33.6426 113.766 33.688 113.694 33.7173C113.659 33.7317 113.633 33.7431 113.618 33.7494C113.612 33.7517 113.607 33.752 113.605 33.7529L113.606 33.7538C113.445 33.823 113.281 33.8743 113.117 33.9104C106.328 38.2505 101.756 43.6031 98.8596 47.9343C97.366 50.1681 96.3246 52.1199 95.6618 53.5017C104.109 56.1107 110.819 60.4991 115.761 66.9349L116.09 67.3699C116.486 67.9003 116.867 68.4421 117.235 68.9931C117.467 68.9515 117.721 68.9064 117.99 68.8548C119.473 68.5702 121.422 68.1395 123.341 67.5491C125.296 66.9472 127.046 66.2303 128.24 65.4395C128.831 65.0483 129.173 64.7119 129.347 64.467C129.5 64.2533 129.485 64.1733 129.485 64.1703C129.454 63.4132 129.217 63.018 128.979 62.7628C128.694 62.4585 128.239 62.1848 127.602 61.9773C126.284 61.5483 124.874 61.618 124.784 61.6232C123.311 61.7104 122.046 60.5868 121.959 59.1135C121.946 58.894 121.962 58.6794 122 58.4724C122.006 58.4393 122.012 58.406 122.02 58.3732C122.032 58.3184 122.046 58.2641 122.061 58.2106C122.069 58.1838 122.077 58.157 122.086 58.1305C122.103 58.0767 122.123 58.0237 122.144 57.9713C122.157 57.9388 122.17 57.906 122.184 57.8739C122.2 57.8387 122.216 57.8039 122.233 57.7695C122.257 57.7217 122.282 57.6741 122.308 57.6277C122.323 57.6023 122.338 57.5769 122.353 57.552C122.385 57.5013 122.417 57.4511 122.452 57.4024C122.463 57.3865 122.476 57.371 122.487 57.3554C122.53 57.2979 122.575 57.2417 122.623 57.1875C122.627 57.1825 122.632 57.1768 122.636 57.1719C122.688 57.1135 122.744 57.0572 122.801 57.0031C122.807 56.9982 122.813 56.9932 122.818 56.9883C122.984 56.8349 123.172 56.6979 123.381 56.5873C123.674 56.4333 127.338 54.5413 130.361 52.002C131.897 50.7118 133.037 49.4414 133.58 48.3379C134.053 47.3759 133.972 46.8326 133.576 46.2858L133.577 46.2849C133.2 45.7641 132.485 45.3462 130.906 45.3906C129.306 45.4359 127.306 45.9662 125.19 46.7903C121.322 48.2969 117.731 50.5136 116.782 51.1225C116.745 51.1494 116.713 51.1736 116.688 51.1921C115.49 52.0544 113.821 51.7823 112.959 50.5849C112.614 50.1059 112.452 49.5515 112.457 49.0034C112.457 48.9855 112.458 48.9673 112.458 48.9494C112.46 48.8925 112.463 48.8356 112.468 48.7789C112.472 48.7348 112.477 48.6906 112.483 48.6467C112.487 48.6154 112.493 48.5839 112.498 48.5528C112.509 48.4912 112.522 48.4299 112.537 48.3692C112.541 48.3542 112.544 48.3389 112.548 48.324C112.71 47.7116 113.088 47.1532 113.659 46.7773C113.681 46.7625 113.708 46.7445 113.739 46.7242C114.521 46.1511 117.076 44.22 119.38 41.71C120.646 40.3306 121.756 38.8651 122.467 37.4379C123.184 36 123.393 34.8183 123.214 33.8765C123.045 32.9903 122.672 32.6846 122.174 32.482ZM80.668 55.9383C80.829 56.4723 80.99 57.0549 81.1481 57.6912L81.2785 58.2306V58.234C81.5792 59.5167 82.6678 60.5639 85.0424 61.4179C87.4129 62.2704 90.2612 62.6432 93.0015 63.0716C96.1404 63.5622 101.322 64.3146 105.731 64.9472C106.007 64.9867 106.28 65.0252 106.549 65.0637C102.518 61.776 97.527 59.3925 91.4414 57.8704L91.4335 57.8695C89.7337 57.4391 87.9438 57.0761 86.0634 56.7822L80.668 55.9383Z" fill="black"/>
+</svg></span></div></div>
+  <div class="kin-line from-right"><div class="kin-inner"><span class="kin-word">Processo</span><span class="kin-sticker"><svg width="169" height="149" viewBox="0 0 169 149" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M168.814 73.0919C165.32 118.902 114.683 144.865 86.2416 147.622C39.9094 156.351 23.395 114.155 23.395 74.5714C23.395 34.988 13.762 6.57477 98.6274 0.14271C133.033 -2.46493 172.025 30.9975 168.814 73.0919Z" fill="black"/>
+<path d="M147.712 77.328C147.712 116.911 114.646 149 73.8562 149C33.0665 149 0 116.911 0 77.328C0 37.7446 33.0665 5.65589 73.8562 5.65589C114.646 5.65589 147.712 37.7446 147.712 77.328Z" fill="#00983F"/>
+<path d="M142.208 77.328C142.208 40.9521 111.771 11.1691 73.8562 11.1691C35.9418 11.1691 5.50481 40.9521 5.50481 77.328C5.50481 113.704 35.9418 143.487 73.8562 143.487V149C33.0665 149 0 116.911 0 77.328C0 37.7446 33.0665 5.65589 73.8562 5.65589C114.646 5.65589 147.712 37.7446 147.712 77.328C147.712 116.911 114.646 149 73.8562 149V143.487C111.771 143.487 142.208 113.704 142.208 77.328Z" fill="black"/>
+<path d="M89.8278 111.091C65.2411 120.353 48.1911 114.729 37.3195 106.316C31.9846 102.188 28.255 97.4839 25.8611 93.8293C24.6606 91.9966 23.7851 90.4108 23.2029 89.2672C22.9116 88.695 22.6926 88.2317 22.5426 87.9015C22.4677 87.7366 22.4096 87.6048 22.3684 87.5089C22.3478 87.4611 22.3312 87.4219 22.3188 87.3924C22.3127 87.3777 22.3079 87.3649 22.3038 87.3549C22.3018 87.35 22.2995 87.3455 22.2979 87.3418C22.2971 87.3399 22.2957 87.3359 22.2957 87.3359C22.2975 87.3326 22.3905 87.2919 25.6911 85.9417L22.2941 87.3317C21.5278 85.4525 22.4278 83.3068 24.3041 82.5393C26.1774 81.7732 28.3154 82.6704 29.0849 84.5434L29.088 84.549C29.0914 84.5571 29.0981 84.5746 29.1092 84.6004C29.1315 84.6523 29.17 84.7387 29.2239 84.8573C29.3317 85.0947 29.5033 85.4596 29.742 85.9285C30.22 86.8674 30.9634 88.2177 31.9982 89.7974C34.0749 92.9679 37.2811 96.9969 41.8069 100.499C50.6571 107.348 65.0299 112.579 87.2438 104.211C98.449 99.9893 105.651 94.5641 110.254 88.9731C114.853 83.3867 117.002 77.4579 117.837 71.9985C118.675 66.5093 118.183 61.4827 117.466 57.8071C117.109 55.9771 116.702 54.5041 116.389 53.5046C116.233 53.0055 116.101 52.6263 116.013 52.3819C115.968 52.2598 115.935 52.1713 115.915 52.1187C115.905 52.0925 115.898 52.0751 115.894 52.067C115.893 52.0643 115.892 52.0619 115.892 52.0619L115.828 51.8934C115.186 50.0584 116.088 48.0214 117.906 47.2779C119.782 46.5106 121.924 47.4118 122.691 49.2909L119.293 50.6804L122.692 49.2951L122.699 49.3136C122.703 49.3236 122.708 49.3364 122.714 49.3511C122.726 49.3808 122.742 49.4204 122.76 49.4689C122.798 49.5662 122.849 49.7013 122.911 49.8715C123.034 50.212 123.202 50.6954 123.393 51.3062C123.775 52.5268 124.254 54.2652 124.67 56.3982C125.499 60.6497 126.093 66.561 125.093 73.1104C124.088 79.6896 121.472 86.9013 115.917 93.6495C110.365 100.393 102.023 106.497 89.8278 111.091Z" fill="black"/>
+<path d="M92.2814 64.8221C93.9294 60.6426 94.3428 55.3564 93.2462 49.9267C92.1495 44.4971 89.7172 39.7876 86.5769 36.5782C83.4511 33.3836 79.4293 31.5118 75.3001 32.3484C71.1708 33.1849 68.1916 36.475 66.5513 40.6351C64.9033 44.8146 64.4899 50.1007 65.5865 55.5303C66.6832 60.9599 69.1155 65.6696 72.2559 68.879C75.3816 72.0736 79.4034 73.9454 83.5326 73.1088C87.6619 72.2723 90.6411 68.9822 92.2814 64.8221Z" fill="white"/>
+<path d="M91.8977 50.2001C90.846 44.9929 88.5226 40.5358 85.5944 37.543C82.6678 34.552 79.0919 32.9864 75.5728 33.6993C72.0538 34.4124 69.3672 37.2466 67.8315 41.1416C66.2948 45.0389 65.8837 50.0498 66.9354 55.2571C67.9872 60.4644 70.3104 64.9215 73.2387 67.9143C76.1653 70.9052 79.7405 72.4709 83.2595 71.7581C86.7786 71.0451 89.4658 68.2107 91.0017 64.3157C92.5383 60.4184 92.9494 55.4073 91.8977 50.2001ZM94.5954 49.6535C95.7369 55.3054 95.3211 60.8671 93.5619 65.3287C91.817 69.7538 88.5445 73.4998 83.8052 74.46C79.066 75.42 74.5977 73.2421 71.2729 69.8442C67.9206 66.4181 65.3792 61.4556 64.2377 55.8037C63.0962 50.1518 63.512 44.5902 65.2712 40.1286C67.0161 35.7036 70.2879 31.9577 75.0271 30.9974C79.7663 30.0373 84.2345 32.2153 87.5594 35.6132C90.9117 39.0393 93.4539 44.0016 94.5954 49.6535Z" fill="black"/>
+<path d="M85.8442 37.543C88.4458 40.4511 91.3117 45.399 92.2814 50.2001C93.8874 58.1513 91.6283 66.3933 87.6182 69.977C82.8001 68.5073 78.2304 62.8609 76.9272 56.4085C75.1938 47.8258 79.1859 38.8919 85.8442 37.543Z" fill="black"/>
+<path d="M68.4273 73.0919C70.0753 68.9124 70.4886 63.6263 69.392 58.1966C68.2954 52.767 65.863 48.0574 62.7227 44.848C59.5969 41.6535 55.5752 39.7817 51.4459 40.6182C47.3167 41.4548 44.3374 44.7449 42.6971 48.905C41.0491 53.0845 40.6358 58.3705 41.7324 63.8002C42.829 69.2298 45.2613 73.9395 48.4017 77.1489C51.5275 80.3434 55.5492 82.2152 59.6785 81.3787C63.8077 80.5421 66.7869 77.252 68.4273 73.0919Z" fill="white"/>
+<path d="M68.0435 58.4699C66.9918 53.2627 64.6685 48.8056 61.7402 45.8128C58.8136 42.8218 55.2377 41.2563 51.7186 41.9692C48.1996 42.6822 45.5131 45.5165 43.9773 49.4114C42.4406 53.3088 42.0296 58.3197 43.0813 63.527C44.133 68.7343 46.4563 73.1913 49.3846 76.1841C52.3111 79.175 55.8863 80.7407 59.4053 80.0279C62.9244 79.315 65.6117 76.4806 67.1475 72.5855C68.6842 68.6882 69.0952 63.6772 68.0435 58.4699ZM70.7413 57.9234C71.8828 63.5752 71.467 69.1369 69.7077 73.5985C67.9629 78.0236 64.6904 81.7697 59.951 82.7298C55.2118 83.6898 50.7435 81.5119 47.4187 78.114C44.0664 74.688 41.5251 69.7254 40.3835 64.0736C39.242 58.4217 39.6578 52.86 41.417 48.3984C43.1619 43.9734 46.4337 40.2275 51.1729 39.2673C55.9122 38.3072 60.3803 40.4852 63.7052 43.8831C67.0575 47.3092 69.5997 52.2715 70.7413 57.9234Z" fill="black"/>
+<path d="M61.9957 45.1116C64.5973 48.1658 67.4576 52.1496 68.4273 57.1918C70.0333 65.5429 69.2816 74.4273 65.2712 78.191C60.4535 76.6472 54.3766 70.7754 53.0735 63.9991C51.3401 54.9851 55.3323 46.5295 61.9904 45.1127L61.9957 45.1116Z" fill="black"/>
+</svg></span></div></div>
+  <div class="kin-line from-left"><div class="kin-inner"><span class="kin-word">Impatto</span><span class="kin-sticker"><svg width="145" height="175" viewBox="0 0 145 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M111.091 8.89041C110.831 9.30667 110.384 9.56449 109.892 9.59085C87.1285 10.8104 58.5352 31.3059 37.7754 63.7623C17.5524 95.3794 10.3852 129.518 17.3355 151.587C17.6812 152.685 16.7349 153.792 15.5995 153.574L11.7641 152.839C10.2205 152.543 9.6263 154.567 10.8891 155.499L30.196 169.915C53.4456 185.649 94.5436 163.652 121.976 120.771C149.408 77.8897 152.811 30.3612 129.578 14.6533L115.86 5.34331C115.165 4.85873 113.82 4.52325 113.372 5.23994L111.091 8.89041Z" fill="black"/>
+<path d="M104.428 107.373C132.437 65.0006 137.238 18.8942 115.152 4.39156C93.0658 -10.1111 52.4557 12.4814 24.447 54.8536C-3.56182 97.2258 -8.11836 143.425 13.9676 157.928C36.0542 172.431 76.4195 149.745 104.428 107.373Z" fill="#FFDC2F"/>
+<path d="M24.447 54.8536C52.4557 12.4814 93.0658 -10.1111 115.152 4.39156C137.238 18.8942 132.437 65.0006 104.428 107.373C76.4195 149.745 36.0542 172.431 13.9676 157.928C-8.11836 143.425 -3.56182 97.2258 24.447 54.8536ZM74.1508 12.1292C58.4665 20.8549 41.7994 36.554 28.103 57.2741C14.4108 77.9879 6.57887 99.4617 4.78389 117.282C2.96484 135.341 7.3847 148.358 16.3727 154.26C25.3563 160.159 39.0023 159.015 54.8371 150.15C70.4617 141.403 87.071 125.679 100.772 104.952C114.469 84.2314 122.362 62.7756 124.216 44.9761C126.094 26.937 121.726 13.9557 112.747 8.06001C103.759 2.15784 90.0481 3.28515 74.1508 12.1292Z" fill="black"/>
+<path d="M33.9931 61.8579C54.9973 30.1692 84.2147 12.4629 99.2518 22.3098C114.288 32.1574 109.45 65.8286 88.4459 97.5171C67.4417 129.206 38.2249 146.912 23.1878 137.065C8.15142 127.218 12.9892 93.5463 33.9931 61.8579ZM71.0462 30.0787C59.8751 36.8486 47.7405 48.7126 37.5019 64.1593C27.2632 79.6063 21.0853 95.3709 19.2359 108.244C17.3356 121.471 20.1359 130.06 25.4992 133.572C30.8654 137.086 39.9143 136.252 51.3934 129.296C62.5644 122.526 74.6991 110.662 84.9377 95.2152C95.1764 79.7682 101.354 64.0041 103.203 51.1312C105.074 38.1102 102.39 29.5846 97.1902 25.971L96.9404 25.8027C91.5742 22.2889 82.5252 23.1222 71.0462 30.0787Z" fill="black"/>
+<path d="M83.6023 50.8664L83.118 51.5009C83.0583 51.579 83.0046 51.6608 82.9581 51.7461L82.9479 51.7656L82.936 51.7849L79.4062 57.4089C80.6094 58.4705 81.567 59.7799 82.2118 61.2484L82.4966 61.8964L81.8569 62.2042C80.2538 62.9767 78.6726 63.7247 77.1383 64.4677L76.565 64.7459L76.2047 64.22C75.7008 63.4836 75.402 62.919 74.9343 62.337C74.3343 61.6007 73.536 61.0477 72.6338 60.7428L72.6123 60.736L72.5917 60.7276C72.2293 60.5799 71.8315 60.5401 71.4459 60.6135C71.0636 60.6872 70.7106 60.8703 70.4293 61.1411C69.7396 61.8288 69.222 62.6676 68.9182 63.5888L68.8603 63.7744L68.8513 63.8018C67.4319 68.0135 66.2235 72.2931 65.2287 76.624L65.0326 77.4907L65.0278 77.5088C63.9682 81.7633 62.9347 86.0246 61.8226 90.2772L61.3404 92.0982L61.3389 92.1069C60.7498 94.2086 60.0175 96.2679 59.1535 98.2728C58.2896 100.48 56.7069 102.336 54.6595 103.543L54.6403 103.553C53.6402 104.105 52.5367 104.448 51.3976 104.56C50.2744 104.671 49.1408 104.556 48.0633 104.222C48.0518 104.219 48.0403 104.218 48.0302 104.216C46.7753 106.265 45.5499 108.195 44.276 110.288L44.2631 110.309L43.4954 111.478L36.863 107.242L41.3154 100.375C41.1501 100.198 40.9837 100.022 40.8153 99.8443C40.5195 99.5327 40.2173 99.215 39.9222 98.8877L39.9116 98.8755L39.901 98.8625C38.9596 97.7187 38.1884 96.4452 37.6125 95.0832L37.6143 95.0824C37.551 94.9436 37.5172 94.7945 37.5187 94.6432L37.5199 94.5371L37.5509 94.4348C37.5919 94.302 37.6563 94.1802 37.74 94.0749L37.8008 93.9993L37.8789 93.9415C39.4312 92.7931 40.9282 91.8178 42.4402 90.8334L43.3197 90.2613L43.5629 91.2776C43.7028 91.8606 43.8135 92.3046 44.0038 92.6866L44.0905 92.847L44.111 92.8818L44.127 92.918C44.7917 94.3954 45.9924 95.5693 47.4899 96.2027L47.5207 96.2162L47.5505 96.2323C48.0052 96.4752 48.5239 96.5786 49.0397 96.5306C49.5525 96.4827 50.0391 96.283 50.4397 95.9584C51.344 95.2119 52.0324 94.2377 52.4319 93.1375L52.4341 93.1315C53.6804 89.7928 54.7234 86.3825 55.5531 82.9178L55.5544 82.9118L55.5566 82.9049C56.2033 80.3996 56.8254 77.8893 57.4489 75.3753C58.0722 72.8621 58.6961 70.3444 59.3448 67.831C60.062 64.9807 60.9669 62.1798 62.0524 59.4476L62.1823 59.102C62.8597 57.3923 63.9364 55.8662 65.3253 54.6501L65.3469 54.6314C66.3296 53.8341 67.4993 53.2974 68.7474 53.0694C69.99 52.8425 71.2697 52.9291 72.4705 53.3216C72.5269 53.3369 72.5787 53.352 72.6262 53.3657C72.6323 53.3556 72.6386 53.345 72.6451 53.3345L72.653 53.3219L76.9749 46.6337L83.6023 50.8664Z" fill="black"/>
+</svg></span></div></div>
+</section>
+
+
+<!-- ═══ GSAP PROPOSTA 1 — Draggable Fan Cards ═══ -->
+<section id="testem-1">
+  <div class="t1-hd">
+    <div class="lbl" id="t1Lbl">Feedback</div>
+    <div class="sec-title" id="t1Title">DICONO DI ME.</div>
+  </div>
+  <div class="t1-stage" id="t1Stage">
+    <div class="t1-card" id="t1c1">
+      <p class="t1-q">&ldquo;Michele mette tutti a proprio agio, ascolta e valorizza il team guidando con fermezza le scelte creative. Traduce concetti complessi in soluzioni concrete e mai banali — dalle micro-interazioni alla tipografia — creando un linguaggio visivo chiaro e realizzabile.&rdquo;</p>
+      <div class="t1-foot"><div class="t1-name">Lorenzo Costa.</div><div class="t1-role">Senior UX Designer &middot; Tangity (NTT DATA)</div></div>
+    </div>
+    <div class="t1-card" id="t1c2">
+      <p class="t1-q">&ldquo;Lavora con una precisione rara. Ogni consegna &egrave; esattamente quello che serviva &mdash; spesso meglio di quanto immaginato.&rdquo;</p>
+      <div class="t1-foot"><div class="t1-name">Giulia F.</div><div class="t1-role">Head of Comm &middot; Unipol</div></div>
+    </div>
+    <div class="t1-card" id="t1c3">
+      <p class="t1-q">&ldquo;&Egrave; uno dei pochi designer che capisce la differenza tra fare bella grafica e risolvere problemi reali. Con lui il processo &egrave; sempre fluido.&rdquo;</p>
+      <div class="t1-foot"><div class="t1-name">Luca M.</div><div class="t1-role">Design Director &middot; NTT DATA</div></div>
+    </div>
+    <div class="t1-card" id="t1c4">
+      <p class="t1-q">&ldquo;Puntuale, preciso, con un occhio che fa la differenza. L&rsquo;identit&agrave; che ha costruito per noi ci rappresenta al 100%.&rdquo;</p>
+      <div class="t1-foot"><div class="t1-name">Stefano A.</div><div class="t1-role">CEO &middot; ELT Group</div></div>
+    </div>
+    <div class="t1-card" id="t1c5">
+      <p class="t1-q">&ldquo;Ha portato una visione che non sapevamo di avere bisogno. Il LIFE Festival &egrave; nato da quella chiacchierata &mdash; guarda cos&rsquo;&egrave; diventato.&rdquo;</p>
+      <div class="t1-foot"><div class="t1-name">Alessio T.</div><div class="t1-role">Co-founder &middot; LIFE Festival</div></div>
+    </div>
+  </div>
+  <div class="t1-hint">&#8592;&nbsp;&nbsp;trascina per sfogliare&nbsp;&nbsp;&#8594;</div>
+
+<!--<div class="section-sep sep-4 sep-left" aria-hidden="true">
+<svg width="230" height="138" viewBox="0 0 230 138" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M225.814 74.2012C229.612 75.6733 231.185 80.0082 229.017 83.4646C218.217 100.684 182.582 145.708 109.35 136.86C32.9237 124.701 7.44255 74.567 0.400255 55.4286C-1.06257 51.4532 1.64913 47.4885 5.85259 47.0559C23.666 45.2228 69.7705 41.7399 120.331 48.0255C170.554 54.2691 210.424 68.2359 225.814 74.2012Z" fill="black"/>
+<path d="M227.717 75.3635C230.992 78.6154 230.052 83.8746 225.873 85.8227C207.529 94.3737 160.164 113.178 109.582 106.89C58.9391 100.594 18.2278 70.7218 2.86291 57.9758C-0.64249 55.0679 -0.277011 49.8222 3.62069 47.4695C21.4729 36.6936 69.3721 11.6917 120.564 18.0557C171.692 24.4118 212.696 60.4475 227.717 75.3635Z" fill="#5392FF"/>
+<path d="M120.564 18.0557C171.692 24.4118 212.696 60.4475 227.717 75.3635C230.992 78.6154 230.052 83.8746 225.873 85.8227L224.07 86.654C204.567 95.5251 158.583 112.982 109.582 106.89L110.473 99.6873C158.112 105.61 203.161 88.2741 221.8 79.7107C206.399 64.5947 167.415 31.1935 119.674 25.2585C71.904 19.3199 26.6019 42.2261 8.3447 53.0959C23.9811 65.9159 62.8095 93.7619 110.473 99.6873L109.582 106.89C58.9391 100.594 18.2278 70.7218 2.86291 57.9758C-0.64249 55.0679 -0.277011 49.8222 3.62069 47.4695C21.4729 36.6936 69.3721 11.6917 120.564 18.0557Z" fill="black"/>
+<path d="M159.101 62.473C159.101 87.1917 139.119 107.23 114.47 107.23C89.8206 107.23 69.8383 87.1917 69.8383 62.473C69.8383 37.7542 89.8206 17.7157 114.47 17.7157C139.119 17.7157 159.101 37.7542 159.101 62.473Z" fill="#5392FF"/>
+<path d="M151.864 62.473C151.864 41.7627 135.122 24.9737 114.47 24.9737C93.8178 24.9737 77.0759 41.7627 77.0759 62.473C77.0759 83.1832 93.8178 99.9723 114.47 99.9723V107.23C89.8206 107.23 69.8383 87.1917 69.8383 62.473C69.8383 37.7542 89.8206 17.7157 114.47 17.7157C139.119 17.7157 159.101 37.7542 159.101 62.473C159.101 87.1917 139.119 107.23 114.47 107.23V99.9723C135.122 99.9723 151.864 83.1832 151.864 62.473Z" fill="black"/>
+<path d="M147.039 62.473C147.039 80.511 132.457 95.1336 114.47 95.1336C96.4826 95.1336 81.9009 80.511 81.9009 62.473C81.9009 44.435 96.4826 29.8123 114.47 29.8123C132.457 29.8123 147.039 44.435 147.039 62.473Z" fill="white"/>
+<path d="M136.183 62.473C136.183 74.4983 126.461 84.2467 114.47 84.2467C102.478 84.2467 92.7573 74.4983 92.7573 62.473C92.7573 50.4476 102.478 40.6992 114.47 40.6992C126.461 40.6992 136.183 50.4476 136.183 62.473Z" fill="black"/>
+<path d="M62.3217 41.5579C62.2963 41.5719 62.2721 41.5879 62.2467 41.6019L62.3969 41.5189C88.8381 27.0441 103.584 53.874 103.584 53.874C103.584 53.874 88.8439 27.0409 115.172 12.3601L115.322 12.2771C115.297 12.2911 115.27 12.3031 115.245 12.3171C115.27 12.3031 115.295 12.2871 115.32 12.2731L115.17 12.3561C88.7286 26.8309 73.9847 0 73.9847 0C73.9847 0 88.7247 26.8331 62.3967 41.5139L62.2465 41.5969C62.271 41.5859 62.2963 41.5719 62.3217 41.5579Z" fill="#FFDC2F"/>
+<path d="M103.584 53.874C103.584 53.874 88.8381 27.0441 62.3969 41.5189L62.2467 41.6019C62.2721 41.5879 62.2963 41.5719 62.3217 41.5579C62.2963 41.5719 62.271 41.5859 62.2465 41.5969L62.3967 41.5139C88.6632 26.8674 74.0531 0.124765 73.9847 0C74.0534 0.12463 88.7906 26.7966 115.17 12.3561L115.32 12.2731C115.295 12.2871 115.27 12.3031 115.245 12.3171C115.27 12.3031 115.297 12.2911 115.322 12.2771L115.172 12.3601C88.8439 27.0409 103.584 53.874 103.584 53.874ZM95.9707 40.0168C95.9384 39.6123 95.9087 39.2031 95.8896 38.7897C95.6708 34.0446 96.3616 28.6585 99.0281 23.3957C99.5668 22.3323 100.184 21.2846 100.88 20.2549C99.6395 20.2952 98.4266 20.2562 97.242 20.1448C91.3809 19.5933 86.4719 17.3014 82.5889 14.5808C82.2511 14.3441 81.9222 14.1016 81.599 13.8586C81.6312 14.2625 81.6598 14.6708 81.6789 15.0836C81.8977 19.8287 81.2069 25.2146 78.5404 30.4776C78.0015 31.5413 77.3863 32.5904 76.6896 33.6204C77.9292 33.5803 79.1417 33.6177 80.3255 33.7291C86.1865 34.2804 91.0954 36.5726 94.9786 39.293C95.3171 39.5302 95.6467 39.7732 95.9707 40.0168Z" fill="black"/>
+<path d="M140.422 53.5056C140.409 53.4954 140.395 53.4862 140.382 53.4759L140.46 53.5367C154.117 64.2624 143.327 78.1949 143.327 78.1949C143.327 78.1949 154.12 64.2648 167.86 74.8836L167.938 74.9444C167.925 74.9341 167.913 74.9229 167.899 74.9126C167.913 74.9229 167.926 74.9321 167.94 74.9424L167.862 74.8816C154.205 64.1558 164.996 50.2242 164.996 50.2242C164.996 50.2242 154.202 64.1542 140.463 53.5354L140.385 53.4746C140.396 53.4851 140.409 53.4954 140.422 53.5056Z" fill="#FFDC2F"/>
+<path d="M143.327 78.1949C143.327 78.1949 154.117 64.2624 140.46 53.5367L140.382 53.4759C140.395 53.4862 140.409 53.4954 140.422 53.5056C140.409 53.4954 140.396 53.4851 140.385 53.4746L140.463 53.5354C154.202 64.1542 164.996 50.2242 164.996 50.2242C164.996 50.2242 154.205 64.1558 167.862 74.8816L167.94 74.9424C167.926 74.9321 167.913 74.9229 167.899 74.9126C167.913 74.9229 167.925 74.9341 167.938 74.9444L167.86 74.8836C154.12 64.2648 143.327 78.1949 143.327 78.1949ZM149.385 70.382C151.876 69.1662 154.931 68.2869 158.383 68.5065C158.881 68.5383 159.384 68.5966 159.892 68.6752C159.69 68.2012 159.511 67.7259 159.357 67.249C158.292 63.9491 158.385 60.7642 158.944 58.043C158.945 58.0402 158.946 58.0371 158.946 58.0343C158.944 58.0357 158.94 58.0366 158.938 58.038C156.446 59.2538 153.391 60.1314 149.939 59.9118C149.441 59.88 148.938 59.8243 148.43 59.7457C148.631 60.219 148.811 60.6932 148.965 61.1693C150.031 64.4694 149.936 67.6549 149.377 70.3762C149.377 70.3802 149.376 70.3843 149.376 70.3882C149.379 70.3866 149.382 70.3836 149.385 70.382Z" fill="black"/>
+</svg></div>
+</section>--->
+
+
+</main>
+
+<section id="contact">
+  <div class="ct-big" id="ctBig">
+    <div class="ct-line" id="ctLine1">LET&rsquo;S WORK.</div>
+    <div class="ct-line" id="ctLine2" style="display:none"></div>
+  </div>
+  <div class="deck-wrap">
+    <p class="deck-hint" id="deckHint">hover o click per aprire</p>
+    <div class="deck" id="cDeck">
+      <div class="cc" data-href="tel:+393403829575">
+        <div class="cc-label">Telefono</div>
+        <div class="cc-value">+39 340 38 29 575</div>
+        <div class="cc-cta">Chiama →</div>
+      </div>
+      <div class="cc" data-href="https://linkedin.com/in/michelearleo" target="_blank">
+        <div class="cc-label">LinkedIn</div>
+        <div class="cc-value">in/michelearleo</div>
+        <div class="cc-cta">Apri profilo →</div>
+      </div>
+      <div class="cc" data-href="https://behance.net/fiiico" target="_blank">
+        <div class="cc-label">Behance</div>
+        <div class="cc-value">behance.net/fiiico</div>
+        <div class="cc-cta">Vedi lavori →</div>
+      </div>
+      <div class="cc" data-href="https://instagram.com/fiii.co" target="_blank">
+        <div class="cc-label">Instagram</div>
+        <div class="cc-value">@fiii.co</div>
+        <div class="cc-cta">Vai al profilo →</div>
+      </div>
+      <div class="cc" data-type="email" data-href="#">
+        <div class="cc-label">Email</div>
+        <div class="cc-value" id="emVal"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="8ce4e9e0e0e3cceae5e5e5a2efe3">[email&#160;protected]</a></div>
+        <div class="cc-cta">Scrivi →</div>
+      </div>
+      <div class="cc" data-href="https://fiii.co" target="_blank">
+        <div class="cc-label">Sito web</div>
+        <div class="cc-value">fiii.co</div>
+        <div class="cc-cta">Esplora →</div>
+      </div>
+    </div>
+    <p class="deck-close" id="deckClose">click fuori per chiudere</p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">
+    <p>&copy; 2025 Michele Arleo</p>
+    <p class="footer-role">Art Director &middot; UI Designer &middot; Festival Founder</p>
+  </div>
+  <div class="footer-links">
+    <a href="https://linkedin.com/in/michelearleo" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://behance.net/fiiico" target="_blank" rel="noopener">Behance</a>
+    <a href="https://instagram.com/fiii.co" target="_blank" rel="noopener">Instagram</a>
+    <a href="/cdn-cgi/l/email-protection#a5cdc0c9c9cae5c3cccccc8bc6ca"><span class="__cf_email__" data-cfemail="2e464b424241"><span class="__cf_email__" data-cfemail="c8a0ada4a4a788aea1a1a1e6aba7">[email&#160;protected]</span></span></a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
